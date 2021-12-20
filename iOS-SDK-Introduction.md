@@ -19,7 +19,7 @@ The **Rezolve Inside™ SDK** is a full-featured application suite. Capabilities
 - Wallet management
 
 ## Term Definitions[](#term-definitions)
-Below you will find a table with the most common terms utilised throughout the SDK documentation.
+Please, find below a table with the most common terms & abbreviations used throughout this SDK documentation.
 | Term | Definition  |
 | :--- | :--- |
 | Partner | The owner of a mobile application and audience. It is the Partner who wishes to integrate the Rezolve Inside™ SDK capabilities with their app. |
