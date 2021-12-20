@@ -2,12 +2,12 @@ The **Rezolve Inside™ SDK** is a software development kit that enables mobile 
 
 The SDK communicates with the Rezolve online product stack - a set of dashboards and services designed to provide retailers and brands with everything they need to promote and sell via Rezolve, and also provide consumers with a seamless mobile experience.
 
-## Shop Beautiful app
+## Shop Beautiful app [](#shop-beautiful-app)
 A Rezolve enabled demo app is available now live in the AppStore. This app is designed to showcase the unique capabilities of the Rezolve system, and to demonstrate the consumer experience.
 
 [Download the Shop Beautiful app](https://www.rezolve.com/apps)
 
-## Capabilities
+## Capabilities [](#capabilities)
 The **Rezolve Inside™ SDK** is a full-featured application suite. Capabilities that can be integrated into your application include:
 - Enabling Shoppable ads
 - Creating a browsable Mall
@@ -18,7 +18,7 @@ The **Rezolve Inside™ SDK** is a full-featured application suite. Capabilities
 - Consumer account creation, consumer profile, and purchase history.
 - Wallet management
 
-## Term Definitions
+## Term Definitions [](#term-definitions)
 Below you will find a table with the most common terms utilised throughout the SDK documentation.
 | Term | Definition  |
 | :--- | :--- |
