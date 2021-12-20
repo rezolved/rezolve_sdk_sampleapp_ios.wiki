@@ -1,0 +1,3 @@
+The Rezolve Inside SDK is a software development kit that enables mobile app developers to integrate Rezolve’s mobile commerce and engagement capabilities into their new or existing mobile apps.
+
+Rezolve SDK communicates with the Rezolve online product stack - a set of dashboards and services designed to provide retailers and brands with everything they need to promote and sell via Rezolve, and also provide consumers with a seamless mobile experience.
