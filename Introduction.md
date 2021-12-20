@@ -1,3 +1,32 @@
-The Rezolve Inside SDK is a software development kit that enables mobile app developers to integrate Rezolve’s mobile commerce and engagement capabilities into their new or existing mobile apps.
+The **Rezolve Inside™ SDK** is a software development kit that enables mobile app developers to integrate Rezolve’s mobile commerce and engagement capabilities into their new or existing mobile apps.
 
-Rezolve SDK communicates with the Rezolve online product stack - a set of dashboards and services designed to provide retailers and brands with everything they need to promote and sell via Rezolve, and also provide consumers with a seamless mobile experience.
+The SDK communicates with the Rezolve online product stack - a set of dashboards and services designed to provide retailers and brands with everything they need to promote and sell via Rezolve, and also provide consumers with a seamless mobile experience.
+
+## Shop Beautiful app
+A Rezolve enabled demo app is available now live in the AppStore. This app is designed to showcase the unique capabilities of the Rezolve system, and to demonstrate the consumer experience.
+
+[Download the Shop Beautiful app](https://www.rezolve.com/apps)
+
+## Capabilities
+The **Rezolve Inside™ SDK** is a full-featured application suite. Capabilities that can be integrated into your application include:
+- Enabling Shoppable ads
+- Creating a browsable Mall
+- Detection of Geozones
+- Detection of Rezolve encoded visual media like Photos, QR Codes, Barcodes
+- Detection of Rezolve encoded audio streams
+- Presentation of target media, like Products, Categories, Act Interactions, and Act Promotion/Information pages.
+- Consumer account creation, consumer profile, and purchase history.
+- Wallet management
+
+## Term Definitions
+Below you will find a table with the most common terms utilised throughout the SDK documentation.
+| Term | Definition  |
+| ----------- | ----------- |
+| Partner | The owner of a mobile application and audience. It is the Partner who wishes to integrate the Rezolve Inside SDK capabilities with their app. |
+| Developer | The mobile app developer of the Partner. |
+| Consumer | The end user of the Partner’s mobile app. |
+| SDK | Refers to the Rezolve Inside SDK, unless otherwise specified. |
+| RCE | Rezolve Cloud Engine, the online Rezolve application for managing your Products and Categories. |
+| RXP | Rezolve Experience, the online Rezolve portal for creating geozones of interest, and linking them to target offerings. |
+
+For more information on Rezolve, please visit [https://rezolve.com]
