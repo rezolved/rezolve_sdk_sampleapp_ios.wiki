@@ -1,8 +1,8 @@
 ## Minimum Requirements[](#minimum-requirements)
-The currently minimum supported iOS version is **iOS 12** which is available in more than 98% of devices available globally. The target IDE for integrating with the SDK is **Xcode 13** onwards.
+The currently minimum supported iOS version is **iOS 12** which is available in more than 98% of devices in circulation globally. The target IDE for interacting with the SDK is **Xcode 13** onwards.
 
 ## Get an API Key[](#get-an-api-key)
-In order to gain access Rezolve’s services with your own key, you will need to fill-in and submit our request form which can be found here:
+In order to gain access Rezolve’s services, you will need to fill-in and submit our request form which can be found here:
 
 [Request a personalised API Key](https://docs.rezolve.com/docs/ios/license.html)
 
