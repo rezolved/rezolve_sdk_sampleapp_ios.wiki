@@ -1,5 +1,5 @@
 ## Minimum Requirements[](#minimum-requirements)
-The currently minimum supported iOS version is **iOS 12** which is available in more than 98% of devices in circulation globally. The target IDE for interacting with the SDK is **Xcode 13** onwards.
+The minimum supported iOS version currently is **iOS 12** which is available in more than 98% of devices in circulation globally. The target IDE for interacting with the SDK is **Xcode 13** onwards.
 
 ## Get an API Key[](#get-an-api-key)
 In order to gain access Rezolve’s services, you will need to fill-in and submit our request form which can be found here:
@@ -16,7 +16,7 @@ The **Rezolve Inside™ SDK** is distributed through [CocoaPods](https://cocoapo
 
 `sudo gem install cocoapods`
 
-Now you are ready to include the SDK in the `Podfile` of your own project:
+Now, you are ready to include the SDK in the `Podfile` of your own project:
 
 ```js
 platform :ios, '12.0'
@@ -28,8 +28,8 @@ target 'Sample' do
 end
 ```
 
-As a final step, run the following in terminal in order to download the SDK binary:
+As a final step, run the following in terminal in order to download the actual SDK binary:
 
 `pod install`
 
-> **NOTE:** Every new release of RezolveSDK can be updated by typing `pod update RezolveSDK`.
+> **NOTE:** We encourage you to update your workspace with every new release of RezolveSDK by using `pod update RezolveSDK`.
