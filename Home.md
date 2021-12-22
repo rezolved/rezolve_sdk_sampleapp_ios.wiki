@@ -1,6 +1,6 @@
 ![Rezolve Inside™ SDK](https://uploads-ssl.webflow.com/60c9b95c78a3feb6ae939c81/60cb5563bab6864c6073c184_new-logo.png)
 
-Rezolve brings the offline world and the digital world together beautifully. Our mobile technology allows you to join the dots for compelling, effective and measurable customer interactions. Your current images and artwork will link straight to a new world of interaction.
+*Rezolve brings the offline world and the digital world together beautifully. Our mobile technology allows you to join the dots for compelling, effective and measurable customer interactions. Your current images and artwork will link straight to a new world of interaction.*
 
 - [x] **Add a new dimension to print.** Attach exciting, involving content to any print media
 - [x] **Full visibility of your ad campaigns.** Get valuable insights whenever customers scan your ads
