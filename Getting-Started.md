@@ -28,7 +28,7 @@ target 'Sample' do
 end
 ```
 
-As a final step, run the following in terminal in order to download the actual SDK binary:
+As a final step, in order to download the actual SDK binary locally, please execute the following in terminal:
 
 `pod install`
 
