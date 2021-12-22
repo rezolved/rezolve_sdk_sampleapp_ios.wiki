@@ -1,4 +1,4 @@
-## Prerequisites[](#prerequisites)
+## Requirements[](#requirements)
 The minimum supported iOS version currently is **iOS 12** which is available in more than 98% of devices in circulation globally. The target IDE for interacting with the SDK is **Xcode 13** onwards.
 
 - [x] macOS 11.x - 12.x
