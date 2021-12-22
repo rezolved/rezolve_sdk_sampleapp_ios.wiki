@@ -9,8 +9,8 @@ A Rezolve enabled demo app is now available in the AppStore. This app is designe
 
 ## Capabilities[](#capabilities)
 The **Rezolve Inside™ SDK** is a full-featured application suite. Capabilities that can be integrated into your application include:
-- Enabling Shoppable ads
-- Creating a browsable Mall
+- Enabling Shoppable ads - [PDF](https://docs.rezolve.com/docs/ios/images/RezolveOverview-ShoppableAds.pdf)
+- Creating a browsable Mall - [PDF](https://docs.rezolve.com/docs/ios/images/RezolveOverview-Mall.pdf)
 - Detection of Geozones
 - Detection of Rezolve encoded visual media like Photos, QR Codes, Barcodes
 - Detection of Rezolve encoded audio streams
