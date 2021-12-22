@@ -16,7 +16,7 @@ The **Rezolve Inside™ SDK** is distributed through [CocoaPods](https://cocoapo
 
 `sudo gem install cocoapods`
 
-Now, you are ready to include the SDK in the `Podfile` of your own project:
+Now, you are ready to include the SDK in the `Podfile` of your own project. Keep in mind that `Sample` is just a placeholder, and should be substituted by your own App Target name:
 
 ```js
 platform :ios, '12.0'
@@ -28,7 +28,7 @@ target 'Sample' do
 end
 ```
 
-As a final step, in order to download the actual SDK binary locally, please execute the following in terminal:
+Don’t forget to use the `.xcworkspace` file to open your project in Xcode, instead of the `.xcodeproj` file, from here on out. As a final step, in order to download the actual SDK binary locally, please execute the following in terminal:
 
 `pod install`
 
