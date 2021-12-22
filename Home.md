@@ -10,5 +10,5 @@
 - [x] **Instant deployment.** Drop a pin in a map to start promoting today
 
 ## Contents
-- [Overview](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Overview)
+- [Introduction](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Introduction)
 - [Getting Started](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Getting-Started)
