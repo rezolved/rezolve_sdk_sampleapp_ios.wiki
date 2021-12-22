@@ -3,7 +3,7 @@ The minimum supported iOS version currently is **iOS 12** which is available in 
 
 - [x] macOS 11.x - 12.x
 - [x] Xcode 13.x with Swift 5.x (or later)
-- [x] Latest version of Cocoapods
+- [x] Latest version of CocoaPods
 
 ## Get API access[](#get-api-access)
 In order to gain access Rezolve’s services, you will need to fill-in and submit our request form which can be found here:
