@@ -9,7 +9,7 @@ In order to gain access Rezolve’s services with your own key, you will need to
 ## Open Source SDK Sample app[](#open-source-sdk-sample-app)
 The most convenient way to get started with SDK integration is to get familiar with our SDK Sample app hosted right here on Github. This is a complete Xcode project that produces a working application, showcasing the the features described in this documentation.
 
-> NOTE: Remember to fill-in your API details in the file `Config.swift` before attempting to compile and run the SDK Sample app
+> **NOTE:** Remember to fill-in your API details in the file `Config.swift` before attempting to compile and run the SDK Sample app
 
 ## SDK Setup[](#sdk-setup)
 The **Rezolve Inside™ SDK** is distributed through [CocoaPods](https://cocoapods.org/about). In order to proceed with installing the SDK, as a prerequisite, first install the latest version of CocoaPods:
@@ -31,4 +31,4 @@ end
 As a final step, run the following in terminal in order to download the SDK binary:
 `pod install`
 
-> NOTE: Every new release of RezolveSDK can be updated by typing `pod update RezolveSDK`.
+> **NOTE:** Every new release of RezolveSDK can be updated by typing `pod update RezolveSDK`.
