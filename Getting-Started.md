@@ -29,6 +29,7 @@ end
 ```
 
 As a final step, run the following in terminal in order to download the SDK binary:
+
 `pod install`
 
 > **NOTE:** Every new release of RezolveSDK can be updated by typing `pod update RezolveSDK`.
