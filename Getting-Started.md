@@ -7,7 +7,7 @@ In order to gain access Rezolve’s services, you will need to fill-in and submi
 [Request a personalised API Key](https://docs.rezolve.com/docs/ios/license.html)
 
 ## Open Source SDK Sample app[](#open-source-sdk-sample-app)
-The most convenient way to get started with SDK integration is to get familiar with our SDK Sample app hosted right here on Github. This is a complete Xcode project that produces a working application, showcasing the the features described in this documentation.
+The most convenient way to get started with SDK integration is to get familiar with our SDK Sample app hosted right here on Github. This is a complete Xcode project that produces a working application, showcasing the majority of the features described in this documentation.
 
 > **NOTE:** Remember to fill-in your API details in the file `Config.swift` before attempting to compile and run the SDK Sample app.
 
