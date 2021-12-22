@@ -5,7 +5,9 @@ The SDK communicates with the Rezolve online product stack - a set of dashboards
 ## Shop Beautiful app[](#shop-beautiful-app)
 A Rezolve enabled demo app is now available in the AppStore. This app is designed to showcase the unique capabilities of Rezolve's potential, and to demonstrate the consumer experience.
 
-[Download the Shop Beautiful app](https://www.rezolve.com/apps)
+[![AppStore](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/shop-beautiful-by-rezolve/id1466221347)
+
+[More info on the Shop Beautiful app](https://www.rezolve.com/apps)
 
 ## Capabilities[](#capabilities)
 The **Rezolve Inside™ SDK** is a full-featured application suite. Capabilities that can be integrated into your application include:
