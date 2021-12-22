@@ -23,7 +23,7 @@ Please, find below a table with the most common terms & abbreviations used throu
 | Term | Definition  |
 | :--- | :--- |
 | Partner | The owner of a mobile application and audience. It is the Partner who wishes to integrate the Rezolve Inside™ SDK capabilities with their app. |
-| Developer | The mobile app developer acting in favour of the Partner. |
+| Developer | The mobile app developer acting on behalf of the Partner. |
 | Consumer | The end user of the Partner's mobile app. |
 | SDK | Refers to the Rezolve Inside™ SDK, unless otherwise specified. |
 | RCE | Rezolve Cloud Engine, the online Rezolve application for managing your Products and Categories. |
