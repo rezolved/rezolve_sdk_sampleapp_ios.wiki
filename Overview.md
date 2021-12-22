@@ -15,8 +15,8 @@ The **Rezolve Inside™ SDK** is a full-featured application suite. Capabilities
 - Detection of Rezolve encoded visual media like Photos, QR Codes, Barcodes
 - Detection of Rezolve encoded audio streams
 - Presentation of target media, like Products, Categories, Act Interactions, and Act Promotion/Information pages.
-- Consumer account creation, consumer profile, and purchase history.
-- Wallet management
+- Consumer account creation, consumer profile, wallet management, and purchase history.
+- Detailed reporting of consumer behaviour, measurable target goals & retention
 
 ## Term Definitions[](#term-definitions)
 Please, find below a table with the most common terms & abbreviations used throughout this SDK documentation.
