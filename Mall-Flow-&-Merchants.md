@@ -36,9 +36,9 @@ rezolveSession?.merchantManager.getMerchants { (result: Result<[Merchant], Rezol
 Display your subcategories and products as returned by the `getRootCategoryForMerchantWith` call. For subsequent navigation in categories, use `getPaginatedCategoriesAndProducts`.
 
 ```swift
-let merchantId = "12"
+let sampleMerchantId = "12"
 
-rezolveSession?.productManager.getRootCategoryForMerchantWith(id: merchantId) { (result: Result<Category, RezolveError>) in
+rezolveSession?.productManager.getRootCategoryForMerchantWith(id: sampleMerchantId) { (result: Result<Category, RezolveError>) in
     switch result {
     case .success(let category):
         {
@@ -74,15 +74,15 @@ rezolveSession?.productManager.getRootCategoryForMerchantWith(id: merchantId) { 
 ## Accessing a Subcategory
 As the consumer navigates the down the category tree, call `getPaginatedCategoriesAndProducts` to pull a paginated list of subcategories and products for that category.
 ```swift
-let merchantId = "12"
-let categoryId: Int = 70
+let sampleMerchantId = "12"
+let sampleCategoryId: Int = 70
 
 let pageNavigationFilters = PageNavigationFilter(
     productsFilter: PageNavigation(count: 100, pageIndex: 1, sortBy: "product", sort: .ascending),
     categoryFilter: PageNavigation(count: 100, pageIndex: 1, sortBy: "category", sort: .ascending)
 )
 
-rezolveSession?.productManager.getPaginatedCategoriesAndProducts(merchantId: merchantID, categoryId: categoryID, pageNavigationFilters: pageNavigationFilters) { (result: <Rezolve, RezolveError>) in
+rezolveSession?.productManager.getPaginatedCategoriesAndProducts(merchantId: sampleMerchantId, categoryId: sampleCategoryId, pageNavigationFilters: pageNavigationFilters) { (result: <Rezolve, RezolveError>) in
     switch result {
     case .success(let category):
         {
