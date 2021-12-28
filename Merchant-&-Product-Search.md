@@ -37,16 +37,16 @@ rezolveSession?.merchantManager.searchForMerchants(using: searchData, page: page
     case .success(let result):
         {
             // Current state
+            print(result.merchants)
             print(result.page)
             print(result.total)
-            print(result.merchants)
 
             result.merchants.forEach {
                 // Base information
                 print($0.id)
-                print($0.priority)
                 print($0.name)
                 print($0.tagline)
+                print($0.priority)
                 print($0.distance)
 
                 // Assets
@@ -56,8 +56,8 @@ rezolveSession?.merchantManager.searchForMerchants(using: searchData, page: page
                 print($0.logoThumbs)
 
                 // Extra information
-                print($0.contactInformation?.email)
                 print($0.contactInformation?.name)
+                print($0.contactInformation?.email)
                 print($0.contactInformation?.phone)
 
                 // List of Stores
@@ -126,9 +126,9 @@ rezolveSession?.productManager.searchForProducts(using: searchData, page: pageOf
     case .success(let result):
         {
             // Current state
+            print(result.products)
             print(result.page)
             print(result.total)
-            print(result.products)
 
             result.products.forEach {
                 // Base information
