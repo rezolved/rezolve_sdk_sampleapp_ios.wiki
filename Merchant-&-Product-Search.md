@@ -27,7 +27,11 @@ let searchData = MerchantSearchData(
 )
 let pageOffset: Int = 1
 let pageLimit: Int = 50
+```
 
+Now we are ready to combine our desired **Query** structure along with the actual API request:
+
+```swift
 rezolveSession?.merchantManager.searchForMerchants(using: searchData, page: pageOffset, limit: pageLimit) { (result: Result<MerchantSearchResult, RezolveError>) in
     switch result {
     case .success(let merchantSearchResult):
@@ -107,7 +111,7 @@ To search for products you must supply the following parameters:
 let searchData = ProductSearchData(
     query: "book",
     merchantId: "123",
-    orderBy: .score,
+    orderBy: .price,
     order: .descending,
     location: RezolveLocation(longitude: -73.9502622, latitude: 40.6726499),
     includeInResults: .products,
@@ -115,7 +119,11 @@ let searchData = ProductSearchData(
 )
 let pageOffset: Int = 1
 let pageLimit: Int = 50
+```
 
+Now we are ready to combine our desired **Query** structure along with the actual API request:
+
+```swift
 rezolveSession?.productManager.searchForProducts(using: searchData, page: pageOffset, limit: pageLimit, completionHandler: { (result: Result<ProductSearchResult, RezolveError>) in
     switch result {
     case .success(let productSearchResult):
