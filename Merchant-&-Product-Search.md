@@ -34,51 +34,48 @@ Now we are ready to combine our desired **Query** structure along with the actua
 ```swift
 rezolveSession?.merchantManager.searchForMerchants(using: searchData, page: pageOffset, limit: pageLimit) { (result: Result<MerchantSearchResult, RezolveError>) in
     switch result {
-    case .success(let merchantSearchResult):
+    case .success(let result):
         {
             // Current state
-            let page = merchantSearchResult.page
-            let total = merchantSearchResult.total
-            let merchants = merchantSearchResult.merchants
+            print(result.page)
+            print(result.total)
+            print(result.merchants)
 
-            for merchant in merchants {
+            result.merchants.forEach {
                 // Base information
-                let id = merchant.id
-                let priority = merchant.priority
-                let name = merchant.name
-                let tagLine = merchant.tagline
-                let distance = merchant.distance
+                print($0.id)
+                print($0.priority)
+                print($0.name)
+                print($0.tagline)
+                print($0.distance)
 
                 // Assets
-                let banner = merchant.banner
-                let bannerThumbs = merchant.bannerThumbs
-                let logo = merchant.logo
-                let logoThumbs = merchant.logoThumbs
+                print($0.banner)
+                print($0.bannerThumbs)
+                print($0.logo)
+                print($0.logoThumbs)
 
                 // Extra information
-                let info = merchant.contactInformation
-                let infoEmail = info?.email
-                let infoName = info?.name
-                let infoPhone = info?.phone
+                print($0.contactInformation?.email)
+                print($0.contactInformation?.name)
+                print($0.contactInformation?.phone)
 
                 // List of Stores
-                if let stores = merchant.stores {
-                    for store in stores {
-                        let id = store.id
-                        let name = store.name
-                        let location = store.location
+                if let stores = $0.stores {
+                    stores.forEach {
+                        print($0.id)
+                        print($0.name)
+                        print($0.location)
                     }
                 }
 
                 // List of Terms & Conditions
-                let termsAndConditions = merchant.termsAndConditions
-
-                for item in termsAndConditions {
-                    let id = item.id
-                    let storeId = item.storeId
-                    let name = item.name
-                    let content = item.content
-                    let checkboxText = item.checkboxText
+                $0.termsAndConditions.forEach {
+                    print($0.id)
+                    print($0.storeId)
+                    print($0.name)
+                    print($0.content)
+                    print($0.checkboxText)
                 }
             }
         }
@@ -126,28 +123,28 @@ Now we are ready to combine our desired **Query** structure along with the actua
 ```swift
 rezolveSession?.productManager.searchForProducts(using: searchData, page: pageOffset, limit: pageLimit, completionHandler: { (result: Result<ProductSearchResult, RezolveError>) in
     switch result {
-    case .success(let productSearchResult):
+    case .success(let result):
         {
             // Current state
-            let page = productSearchResult.page
-            let total = productSearchResult.total
-            let products = productSearchResult.products
+            print(result.page)
+            print(result.total)
+            print(result.products)
 
-            for product in products {
+            result.products.forEach {
                 // Base information
-                let id = product.id
-                let merchantId = product.merchantId
-                let merchantName = product.merchantName
-                let categoryId = product.categoryId
-                let categoryName = product.categoryName
-                let price = product.price
-                let isAct = product.isAct
-                let isVirtual = product.isVirtual
-                let hasRequiredOptions = product.hasRequiredOptions
+                print($0.id)
+                print($0.merchantId)
+                print($0.merchantName)
+                print($0.categoryId)
+                print($0.categoryName)
+                print($0.price)
+                print($0.isAct)
+                print($0.isVirtual)
+                print($0.hasRequiredOptions)
 
                 // Assets
-                let image = product.image
-                let imageThumbs = product.thumbs
+                print($0.image)
+                print($0.thumbs)
             }
         }
 
