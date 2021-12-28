@@ -10,7 +10,7 @@ Merchant search offers the following features:
 > :information_source: In order to get Merchants sorted by **Distance**, each Merchant in your ecosystem must configure at least one "Store" in the **Merchant Portal**, supplying longitude and latitude.
 
 Search for a merchant requires the following parameters:
-- [x] **Query string** - *Optional*. Leave it blank to get all merchants. If more than one term is supplied, terms are matched on an AND basis.
+- [x] **Query string** - *Optional*. Leave it blank to get all **Merchants**. If more than one term is supplied, terms are matched on an AND basis.
 - [x] **Order By** - Should merchants be sorted by `.location`.
 - [x] **Order** - `.ascending` or `.descending`.
 - [x] **Location** - *Optional*. The `latitude` and `longitude` of the consumer phone. Merchant list cannot be sorted by distance without this parameter.
@@ -76,6 +76,70 @@ rezolveSession?.merchantManager.searchForMerchants(using: searchData, page: page
                     let content = item.content
                     let checkboxText = item.checkboxText
                 }
+            }
+        }
+
+    case .failure(let error):
+        // Error handling
+    }
+})
+```
+
+## Product Search
+Product search offers the following features:
+
+- Search **Products** across all **Merchants** in your ecosystem
+- Search the **Products** of a single **Merchant** (by specifying a Merchant ID)
+- Sort results by search SCORE or PRICE
+- Order results **Ascending** or **Descending**.
+
+To search for products you must supply the following parameters:
+- [x]  **Query string** - *Optional*. Leave it blank to get all **Products**. If more than one term is supplied, terms are matched on an AND basis.
+- [x] **Merchant ID** - *Optional*. If supplied, restricts **Product** search to the specified Merchant.
+- [x] **Product Type** - Can be `.products`, `.acts`, or `.all`.
+- [x] **Order By** - Should products be sorted by `.price`.
+- [x] **Order** - `.ascending` or `.descending`.
+- [x] **Location** - *Optional*. The `latitude` and `longitude` of the consumer phone.
+- [x] **Offset** - For pagination, offset is the number of pages to skip. Setting this to zero gets the first page of results.
+- [x] **Limit** - For pagination, the number of results to return per page.
+
+```swift
+let searchData = ProductSearchData(
+    query: "book",
+    merchantId: "123",
+    orderBy: .score,
+    order: .descending,
+    location: RezolveLocation(longitude: -73.9502622, latitude: 40.6726499),
+    includeInResults: .products,
+    deviceInfo: DeviceInfo.current
+)
+let pageOffset: Int = 1
+let pageLimit: Int = 50
+
+rezolveSession?.productManager.searchForProducts(using: searchData, page: pageOffset, limit: pageLimit, completionHandler: { (result: Result<ProductSearchResult, RezolveError>) in
+    switch result {
+    case .success(let productSearchResult):
+        {
+            // Current state
+            let page = productSearchResult.page
+            let total = productSearchResult.total
+            let products = productSearchResult.products
+
+            for product in products {
+                // Base information
+                let id = product.id
+                let merchantId = product.merchantId
+                let merchantName = product.merchantName
+                let categoryId = product.categoryId
+                let categoryName = product.categoryName
+                let price = product.price
+                let isAct = product.isAct
+                let isVirtual = product.isVirtual
+                let hasRequiredOptions = product.hasRequiredOptions
+
+                // Assets
+                let image = product.image
+                let imageThumbs = product.thumbs
             }
         }
 
