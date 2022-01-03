@@ -82,7 +82,7 @@ let pageNavigationFilters = PageNavigationFilter(
     categoryFilter: PageNavigation(count: 100, pageIndex: 1, sortBy: "category", sort: .ascending)
 )
 
-rezolveSession?.productManager.getPaginatedCategoriesAndProducts(merchantId: sampleMerchantId, categoryId: sampleCategoryId, pageNavigationFilters: pageNavigationFilters) { (result: <Rezolve, RezolveError>) in
+rezolveSession?.productManager.getPaginatedCategoriesAndProducts(merchantId: sampleMerchantId, categoryId: sampleCategoryId, pageNavigationFilters: pageNavigationFilters) { (result: <Category, RezolveError>) in
     switch result {
     case .success(let category):
         {
