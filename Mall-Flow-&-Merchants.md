@@ -3,7 +3,7 @@ A consumer can enter the **Mall** by clicking on a related navigation option wit
 Once a **Merchant** is selected, the consumer shifts into **Product/Category** browsing mode. Once a product has been selected, purchasing follows one of the previous examples of **Instant Buy Flow** or **Cart Buy Flow**.
 
 ## Get list of Merchants in the Mall
-All SDK related **Managers** like `merchantManager` are already initialised the developer. In order to get a list of **Merchants**, proceed by calling `getMerchants`, providing an implementation of `result` as a parameter. This will return an array of `Merchant` objects. Parse each `Merchant` object separately to get the `id`, `name`, `tagline, `banner`, `logo`, and all other parameters that are useful for your own app development.
+All SDK related **Managers** like `merchantManager` are already initialised for the developer. In order to get a list of **Merchants**, proceed by calling `getMerchants`, providing an implementation of `result` as a parameter. This will return an array of `Merchant` objects. Parse each `Merchant` object separately to get the `id`, `name`, `tagline, `banner`, `logo`, and all other parameters that are useful for your own app development.
 
 ```swift
 rezolveSession?.merchantManager.getMerchants { (result: Result<[Merchant], RezolveError>) in
