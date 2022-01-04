@@ -132,7 +132,7 @@ When the consumer taps on a **Product**, call `getProductDetails` to fetch the p
 ```swift
 let sampleMerchantID = "12"
 let sampleCategoryID: Int = 70
-let sampleProductID: Int = 6
+let sampleProductID = "6"
 let sampleProduct = Product(id: sampleProductID)
 
 rezolveSession?.productManager.getProductDetails(merchantId: sampleMerchantID, categoryId: sampleCategoryID, product: sampleProduct) { (result: Result<Product, RezolveError>) in
