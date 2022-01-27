@@ -68,24 +68,24 @@ rezolveSession?.userActivityManager.getOrders() { (result: Result<[HistoryTransa
 Description of the fields for the **HistoryTransactionDetails** model:
 
 - Parameters:
-    - timestamp: Order placement timestamp.
-    - status: Order's status.
-    - shippingMethod: Order's shipping method.
-    - shippingAddress: Order's shipping address.
-    - storeDetails: Order's store details.
-    - price: Order's price.
-    - phone: Client's phone.
-    - paymentMethod: Payment method used at order placement.
-    - partnerId: Partner's Id.
-    - orderId: Order's id.
-    - merchantPhone: Merchant's phone.
-    - merchantName: Merchant's name.
-    - merchantId: Merchant's id.
-    - merchantEmail: Merchant's email.
-    - lastName: Client's last name.
-    - merchantId: Products being part of an order.
-    - location: Optional order placement location.
-    - firstName: Client's first name.
-    - email: Client's email.
-    - billingAddress: Client's billing address
-    - additionalAttributes: Additional details..
+    - **timestamp**: Order placement timestamp.
+    - **status**: Order's status.
+    - **shippingMethod**: Order's shipping method.
+    - **shippingAddress**: Order's shipping address.
+    - **storeDetails**: Order's store details.
+    - **price**: Order's price.
+    - **phone**: Client's phone.
+    - **paymentMethod**: Payment method used at order placement.
+    - **partnerId**: Partner's Id.
+    - **orderId**: Order's id.
+    - **merchantPhone**: Merchant's phone.
+    - **merchantName**: Merchant's name.
+    - **merchantId**: Merchant's id.
+    - **merchantEmail**: Merchant's email.
+    - **lastName**: Client's last name.
+    - **merchantId**: Products being part of an order.
+    - **location**: Optional order placement location.
+    - **firstName**: Client's first name.
+    - **email**: Client's email.
+    - **billingAddress**: Client's billing address
+    - **additionalAttributes**: Additional details..
