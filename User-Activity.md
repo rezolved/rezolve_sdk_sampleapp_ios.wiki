@@ -16,8 +16,8 @@ All SDK related Managers like **userActivityManager** are already initialised fo
 To fetch the list of orders from the server, call the **getOrders** function.
 
 - Parameters:
-    - date: Optional date. Defaults to the date/time the method is called.
-    - completionHandler: A closure to be called when the task is completed.
+    - **date**: Optional date. Defaults to the date/time the method is called.
+    - **completionHandler**: A closure to be called when the task is completed.
 
 Server will provide an array of `HistoryTransactionDetails` in case of success or an error if failed.
 
