@@ -19,7 +19,7 @@ To fetch the list of orders from the server, call the **getOrders** function.
     - date: Optional date. Defaults to the date/time the method is called.
     - completionHandler: A closure to be called when the task is completed.
 
-Server will provide an array of `HistoryTransaction` in case of success or an error if failed.
+Server will provide an array of `HistoryTransactionDetails` in case of success or an error if failed.
 
 ```swift
 rezolveSession?.userActivityManager.getOrders() { (result: Result<[HistoryTransactionDetails], RezolveError>) in
@@ -64,3 +64,28 @@ rezolveSession?.userActivityManager.getOrders() { (result: Result<[HistoryTransa
     }
 })
 ```
+
+Description of the fields for the **HistoryTransactionDetails** model:
+
+- Parameters:
+    - timestamp: Order placement timestamp.
+    - status: Order's status.
+    - shippingMethod: Order's shipping method.
+    - shippingAddress: Order's shipping address.
+    - storeDetails: Order's store details.
+    - price: Order's price.
+    - phone: Client's phone.
+    - paymentMethod: Payment method used at order placement.
+    - partnerId: Partner's Id.
+    - orderId: Order's id.
+    - merchantPhone: Merchant's phone.
+    - merchantName: Merchant's name.
+    - merchantId: Merchant's id.
+    - merchantEmail: Merchant's email.
+    - lastName: Client's last name.
+    - merchantId: Products being part of an order.
+    - location: Optional order placement location.
+    - firstName: Client's first name.
+    - email: Client's email.
+    - billingAddress: Client's billing address
+    - additionalAttributes: Additional details..
