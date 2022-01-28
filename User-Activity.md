@@ -1,15 +1,14 @@
-Wondering how to get information about your users activities? The User Activity Manager is your answer. It provides information about the historical transactions that the user has performed. The User Activity will display user activities based on your filter criteria (whether it be date, the scan identifier)
+In order to present information about user's activities throughout the app, you will need to use the **Activity Manager**. It provides insights on purchase history, shipping method, delivery address, total product pricing, and other useful details. Your search criteria depends entirely on providing a Date object, so you can get history items based on specific timeframes.
 
 ## User Activity Manager
 
-Manager offers the following features:
+The following features are available:
+- Get all available orders.
+- Get transaction history item.
+- Get transaction history item, with the provided identifier.
+- Post a history item.
 
-- Get orders from server.
-- Get transaction history from server.
-- Get transaction history with the provided identifier.
-- Post a history item to server.
-
-All SDK related Managers like **userActivityManager** are already initialised for the developer. 
+> :information_source: All SDK related Managers like **userActivityManager** are already initialised for the developer. 
 
 ## Get orders from server
 
@@ -19,7 +18,7 @@ To fetch the list of orders from the server, call the **getOrders** function.
     - **date**: Optional date. Defaults to the date/time the method is called.
     - **completionHandler**: A closure to be called when the task is completed.
 
-Server will provide an array of `HistoryTransactionDetails` in case of success or an error if failed.
+Result will be an array of `HistoryTransactionDetails` in case of success, or an error if it failed.
 
 ```swift
 rezolveSession?.userActivityManager.getOrders() { (result: Result<[HistoryTransactionDetails], RezolveError>) in
