@@ -50,3 +50,10 @@ extension ViewController: ProductDelegate {
     }
 }
 ```
+
+## Handling Scanning results
+
+After the delegation methods have received their designated data objects, refer to the following documentation sections for more information:
+- Learn how to present a `Product`
+- Present a `Rezolve.Category`
+- Handle the contents of `ResolverEngagement`
