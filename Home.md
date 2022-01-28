@@ -14,5 +14,5 @@
 - [Getting Started](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Getting-Started)
 - [Mall Flow & Merchants](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Mall-Flow-&-Merchants)
 - [Merchant & Product Search](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Merchant-&-Product-Search)
-- [User Activity](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/User-Activity)
 - [Scanning Advertisements](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Scanning-Advertisements)
+- [User Activity](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/User-Activity)
