@@ -95,7 +95,7 @@ Product search offers the following features:
 - Order results **Ascending** or **Descending**.
 
 To search for products you must supply the following parameters:
-- [x]  **Query string** - *Optional*. Leave it blank to get all **Products**. If more than one term is supplied, terms are matched on an AND basis.
+- [x] **Query string** - *Optional*. Leave it blank to get all **Products**. If more than one term is supplied, terms are matched on an AND basis.
 - [x] **Merchant ID** - *Optional*. If supplied, restricts **Product** search to the specified Merchant.
 - [x] **Product Type** - Can be `.products`, `.acts`, or `.all`.
 - [x] **Order By** - Should products be sorted by `.price`.
