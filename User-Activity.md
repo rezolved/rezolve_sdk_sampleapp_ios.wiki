@@ -4,8 +4,8 @@ In order to present information about user's activities throughout the app, you 
 
 The following features are available:
 - Get all available orders.
-- Get transaction history item.
-- Get transaction history item, with the provided identifier.
+- Get transaction history items for a time period.
+- Get transaction history items with the provided identifier.
 - Post a history item.
 
 > :information_source: All SDK related Managers like **userActivityManager** are already initialised for the developer. 
@@ -70,8 +70,8 @@ Description of the fields for the **HistoryTransactionDetails** model:
     - **timestamp**: Order placement timestamp.
     - **status**: Order's status.
     - **shippingMethod**: Order's shipping method.
-    - **shippingAddress**: Order's shipping address.
-    - **storeDetails**: Order's store details.
+    - **shippingAddress**: Order's shipping address. *Optional
+    - **storeDetails**: Order's store details. *Optional
     - **price**: Order's price.
     - **phone**: Client's phone.
     - **paymentMethod**: Payment method used at order placement.
@@ -81,10 +81,64 @@ Description of the fields for the **HistoryTransactionDetails** model:
     - **merchantName**: Merchant's name.
     - **merchantId**: Merchant's id.
     - **merchantEmail**: Merchant's email.
-    - **lastName**: Client's last name.
+    - **lastName**: Client's last name. *Optional
     - **merchantId**: Products being part of an order.
-    - **location**: Optional order placement location.
-    - **firstName**: Client's first name.
-    - **email**: Client's email.
-    - **billingAddress**: Client's billing address
-    - **additionalAttributes**: Additional details..
+    - **location**: Optional order placement location. *Optional
+    - **firstName**: Client's first name. *Optional
+    - **email**: Client's email. *Optional
+    - **billingAddress**: Client's billing address. *Optional
+    - **additionalAttributes**: Additional details. *Optional
+
+
+## Get transaction history items for a time period
+
+To fetch a list of historical transactions from the server, call the **getHistoryItems** function.
+
+- Parameters:
+    - **from**: Optional initial date.
+    - **to**: Optional end date.
+    - **completionHandler**: A closure to be called when the task is completed.
+
+Result will be an array of `HistoryItem` in case of success, or an error if it failed.
+
+```swift
+rezolveSession?.userActivityManager.getHistoryItems() { (result: Result<[HistoryItem], RezolveError>) in
+    switch result {
+    case .success(let orders):
+        {
+            orders.forEach {
+                // Information
+                let id = $0.id
+                let catalogName = $0.catalogName
+                let productName = $0.productName
+                let merchantName = $0.merchantName
+                let type = $0.type
+                let partnerId = $0.partnerId
+                let merchantId = $0.merchantId
+                let entityId = $0.entityId
+                let catalogId = $0.catalogId
+                let productId = $0.productId
+                let location = $0.location
+            }
+        }
+
+    case .failure(let error):
+        // Error handling
+    }
+})
+```
+
+Description of the fields for the **HistoryItem** model:
+
+- Parameters:
+    - **id**: The history item identifier.
+    - **catalogName**: The catalog name. *Optional
+    - **productName**: The product name. *Optional
+    - **merchantName**: The merchant name.
+    - **type**: The type.
+    - **partnerId**: The partner identifier.
+    - **merchantId**: The merchant identifier.
+    - **entityId**: The entity identifier. *Optional
+    - **catalogId**: The catalog identifier.
+    - **productId**: The product identifier. *Optional
+    - **location**: The location.
