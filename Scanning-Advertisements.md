@@ -39,6 +39,7 @@ extension ViewController: ProductDelegate {
     }
 
     func onSspEngagementResult(engagement: ResolverEngagement) {
+        // The user has scanned an image that resolved into a `ResolverEngagement`
     }
 
     func onError(error: String) {
