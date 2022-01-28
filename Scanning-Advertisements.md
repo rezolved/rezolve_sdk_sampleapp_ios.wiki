@@ -51,7 +51,7 @@ extension ViewController: ProductDelegate {
 }
 ```
 
-## Handling Scanning results
+## Handling Scan results
 
 After the delegation methods have received their designated data objects, refer to the following documentation sections for more information:
 - Learn how to present a `Product`
