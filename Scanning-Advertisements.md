@@ -6,7 +6,7 @@ One of the most engaging features of **Rezolve Inside™ SDK** is transforming p
 - [x] Website
 
 ## Prerequisites
-You will need to add the `NSCameraUsageDescription` permission into `Info.plist` of your application. A typical explanation of why your Rezolve-enabled application is asking this permission for would be `Allow camera usage for scanning visual engagements`. Feel free to add more detail to it, if conditions demand it.
+You will need to add the `NSCameraUsageDescription` permission into the `Info.plist` file of your application. A typical explanation of why your Rezolve-enabled application is asking for this permission would be `Allow camera usage for scanning visual engagements`. Feel free to add more detail to it, if conditions demand it.
 
 ## Invoking the ScanManager
 Create a designated `ViewController` to handle the **Camera Scan** integration. Initialise `scanManager`, and enable the scan screen using `session.startVideoScan()`.
