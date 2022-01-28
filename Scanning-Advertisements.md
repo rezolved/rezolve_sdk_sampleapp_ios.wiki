@@ -6,7 +6,7 @@ One of the most engaging features of **Rezolve Inside™ SDK** is transforming p
 - [x] Website
 
 ## Invoking the ScanManager
-Create a designated `ViewController` to handle the **Camera Scan** integration. Initialise `scanManager`, and enable the scan screen using `session.startVideoScan()`. When an image is scanned, the delegation methods of `ProductScan` will contain all information regarding the engagement that was resolved.
+Create a designated `ViewController` to handle the **Camera Scan** integration. Initialise `scanManager`, and enable the scan screen using `session.startVideoScan()`.
 
 ```swift
 guard let scanManager = rezolveSession?.getScanManager() else {
@@ -15,7 +15,11 @@ guard let scanManager = rezolveSession?.getScanManager() else {
 
 scanManager.productResultDelegate = self
 try? scanManager.startVideoScan(scanCameraView: self.view as! ScanCameraView, rectOfInterest: .frame)
+```
 
+When an image is scanned, the delegation methods of `ProductScan` will contain all information regarding the engagement that was resolved.
+
+```swift
 extension ViewController: ProductDelegate {
 
     func onStartRecognizeImage() {
