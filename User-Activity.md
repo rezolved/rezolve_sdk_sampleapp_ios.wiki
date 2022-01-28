@@ -70,8 +70,8 @@ Description of the fields for the **HistoryTransactionDetails** model:
     - **timestamp**: Order placement timestamp.
     - **status**: Order's status.
     - **shippingMethod**: Order's shipping method.
-    - **shippingAddress**: Order's shipping address. *Optional
-    - **storeDetails**: Order's store details. *Optional
+    - **shippingAddress**: Order's shipping address. _***Optional**_
+    - **storeDetails**: Order's store details. _***Optional**_
     - **price**: Order's price.
     - **phone**: Client's phone.
     - **paymentMethod**: Payment method used at order placement.
@@ -81,13 +81,13 @@ Description of the fields for the **HistoryTransactionDetails** model:
     - **merchantName**: Merchant's name.
     - **merchantId**: Merchant's id.
     - **merchantEmail**: Merchant's email.
-    - **lastName**: Client's last name. *Optional
+    - **lastName**: Client's last name. _***Optional**_
     - **merchantId**: Products being part of an order.
-    - **location**: Optional order placement location. *Optional
-    - **firstName**: Client's first name. *Optional
-    - **email**: Client's email. *Optional
-    - **billingAddress**: Client's billing address. *Optional
-    - **additionalAttributes**: Additional details. *Optional
+    - **location**: Optional order placement location. _***Optional**_
+    - **firstName**: Client's first name. _***Optional**_
+    - **email**: Client's email. _***Optional**_
+    - **billingAddress**: Client's billing address. _***Optional**_
+    - **additionalAttributes**: Additional details. _***Optional**_
 
 
 ## Get transaction history items for a time period
@@ -132,13 +132,13 @@ Description of the fields for the **HistoryItem** model:
 
 - Parameters:
     - **id**: The history item identifier.
-    - **catalogName**: The catalog name. *Optional
-    - **productName**: The product name. *Optional
+    - **catalogName**: The catalog name. _***Optional**_
+    - **productName**: The product name. _***Optional**_
     - **merchantName**: The merchant name.
     - **type**: The type.
     - **partnerId**: The partner identifier.
     - **merchantId**: The merchant identifier.
-    - **entityId**: The entity identifier. *Optional
+    - **entityId**: The entity identifier. _***Optional**_
     - **catalogId**: The catalog identifier.
-    - **productId**: The product identifier. *Optional
+    - **productId**: The product identifier. _***Optional**_
     - **location**: The location.
