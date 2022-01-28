@@ -1,9 +1,12 @@
-The premise of **Shoppable Ads** is to capture an image scan (usually an advertisement) using the **Scan Manager**, resolve it into a product URL, fetch the product info, and enable purchase via saved account information.
+One of the most engaging features of **Rezolve Inside™ SDK** is transforming plain advertisements into **Shoppable Ads**. The user can now use Rezolve to scan an advertisement that has is enriched with Rezolve's watermark, in order to get presented with one of the following:
+- [x] Merchant landing page
+- [x] Subcategories
+- [x] Promoted Product
+- [x] Interactive Act or Promotion
+- [x] Website
 
-In the **Instant Buy** flow, we purchase the product immediately, without first adding it to the cart.
-
-## Capture image and get product
-First, initialise `scanManager`, and enable the scan screen using `session.startVideoScan()`, and capture a watermarked image. The `scanManager` recognises the encoded product data, and extracts `merchantId`, `catalogId`, and `productId` from the image, automatically calling `getProduct`.
+## Invoking the ScanManager
+First, initialise `scanManager`, and enable the scan screen using `session.startVideoScan()`, and capture a watermarked image. Then `scanManager` recognises the encoded product data, and extracts `merchantId`, `catalogId`, and `productId` from the image, automatically calling `getProduct`.
 
 ```swift
 guard let scanManager = rezolveSession?.getScanManager() else {
@@ -34,6 +37,7 @@ extension ViewController: ProductDelegate {
     func onProductResult(product: Product) {
         // See "Mall" section "4. If the consumer clicks a Product, call `getProduct`"
     }
+
 
     func onError(error: String) {
         // Error handling
