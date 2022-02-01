@@ -90,8 +90,7 @@ func guestLogin(entityId: String, success: @escaping (GuestUser) -> Void, error:
             headers: headers
         )
         
-        request.responseJSON { [weak self] response in
-            guard let self = self else { return }
+        request.responseJSON { response in
             guard response.result.isSuccess else {
                 error(.failedLoginResponse)
                 return
@@ -110,4 +109,46 @@ func guestLogin(entityId: String, success: @escaping (GuestUser) -> Void, error:
             success(guestUserInfo)
         }
     }
+```
+
+## Pairing a guest with a logged-in user.
+
+To connect a guest to a logged-in user, we need to send information to the API such as the device ID number. Guests can also create their own accounts by registering themselves on the special page. The action steps will be the same in this case.
+
+```swift
+func signIn(successCallback: @escaping (String?, String?) -> Void, errorCallback: @escaping (Error?, Int?) -> Void) {
+   let data: [String: String] = {
+        return [
+            "username": "user",
+            "password": "password",
+            "deviceId": Device().id
+        ]
+    }()
+        
+    let headers = [
+        "x-rezolve-partner-apikey": REZOLVE_API_KEY
+    ]
+
+    let request = Alamofire.request(.../credentials/login...,
+        method: .post,
+        parameters: data,
+        encoding: JSONEncoding.default,
+        headers: headers)
+        
+    request.responseJSON { requestResult in
+        if(requestResult.response?.statusCode == 200) {
+            // Auth information 
+            let jwt = response.response?.allHeaderFields["Authorization"] as? String
+            let refreshToken = response.response?.allHeaderFields["Refresh-Token"] as? String
+
+            if let json = requestResult.result.value as? [String: Any] {
+                let entityId: String? = json["sdkEntity"] as? String
+                let partnerId: String? = json["sdkPartner"] as? String
+                successCallback(entityId, partnerId)
+            }
+        } else {
+           errorCallback(requestResult.error, requestResult.response?.statusCode)
+        }
+    }
+}
 ```
