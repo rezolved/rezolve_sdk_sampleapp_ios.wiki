@@ -16,4 +16,4 @@
 - [Merchant & Product Search](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Merchant-&-Product-Search)
 - [Scanning Advertisements](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Scanning-Advertisements)
 - [User Activity](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/User-Activity)
-- [User Activity](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/How-To:-Create-a-guest-user)
+- [Create a Guest User](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/How-To:-Create-a-guest-user)
