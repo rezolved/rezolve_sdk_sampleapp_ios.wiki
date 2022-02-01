@@ -8,9 +8,9 @@ In order to add a payment method to the user's payment methods, proceed by calli
 
 ```swift
 let cardToSave = PaymentCard()
-rezolveSession?.walletManager.create(paymentCard: cardToSave, completionHandler: { [weak self] (result: Result<[PaymentCard], RezolveError>) in
+rezolveSession?.walletManager.create(paymentCard: cardToSave, completionHandler: { [weak self] (result: Result<PaymentCard, RezolveError>) in
    switch result {
-      case .success(let cards):
+      case .success(let card):
          // Handle success
       }
     case .failure(let error):
