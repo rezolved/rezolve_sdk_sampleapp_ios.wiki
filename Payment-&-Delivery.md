@@ -1,7 +1,7 @@
 A necessary feature for any online shopping platform is management of the user's payment methods and their preferred delivery addresses.  Payment cards are the default payment method supported by **Rezolve Inside™ SDK**.
 
 
-# Managing Payment methods
+## Managing Payment methods
 All payment method management is handled by the `rezolveSession`'s `walletManager` in the form of `PaymentCard` instances. A reminder, just like all other managers the `walletManager` is already initialised for the developer.
 
 In order to **add a payment method** to the user's payment methods, proceed by calling `walletManager`'s `create`, providing the payment method in the `PaymentCard` format as a parameter.
@@ -75,7 +75,7 @@ rezolveSession?.walletManager.delete(paymentCard: cardToDelete, completionHandle
 })
 ```
 
-# Managing Delivery addresses
+## Managing Delivery addresses
 
 All address management is handled by the `rezolveSession`'s `addressbookManager` in the form of `Address` instances. A reminder, just like all other managers the `addressbookManager` is already initialised for the developer.
 
