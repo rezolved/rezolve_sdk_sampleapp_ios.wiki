@@ -60,3 +60,16 @@ rezolveSession?.rxpManager.updateUserTags(tagsPayload: tags, completionHandler: 
     }
 })
 ```
+
+## Invoking Location Tracking
+After the user has identified to the backend service, and his/her **Interest Tags** are set, the last step would be to engage **Location Tracking**.
+
+```swift
+let rezolveSsp = rezolveSdk?.createRezolveSsp(callback: {
+    // Placeholder for possible actions
+})
+
+private var nearbyEngagementsManager: NearbyEngagementsManager? {
+    return rezolveSsp?.nearbyEngagementsManager
+}
+```
