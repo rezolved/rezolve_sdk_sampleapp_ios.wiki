@@ -25,7 +25,7 @@ rezolveSession?.rxpManager.requestCheckIn(checkInPayload: checkInPayload, comple
 > :information_source: The `pushTokenType` can be either `"APN_DEBUG"` or `"APN_RELEASE"`. This decision is based on whether you are running the application in Xcode's debugging mode, or from the AppStore/TestFlight.
 
 ## Getting available Interest Tags
-With the current user already in `check-in` state, as seen in the previous section, we can now fetch the state of the user's **Interest Tags**. An array of `RXPTag` models will be provided as a response to this request indicating the following parameters for each item:
+With the current user already in `check-in` state, as seen in the previous section, we can now fetch the state of the user's **Interest Tags**. An array of `RXPTag` models will be provided as a response to this request, indicating the following parameters for each item:
 
 - `tagId` A unique identifier for this item
 - `name` Descriptive name of the Interest Tag
