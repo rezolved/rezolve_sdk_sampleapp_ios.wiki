@@ -28,7 +28,7 @@ rezolveSession?.customerProfileManagerupdate(customerProfile: CustomerProfile, c
 })
 ```
 
-The developer also has the option of updating the customer's Marketing Authorization. To do this proceed by calling `customerProfileManager`'s `update` method, providing the updated Marketing Authorization in the `Bool?` format as a parameter.
+The developer also has the option of updating the customer's Marketing Authorization. To do this proceed by calling `customerProfileManager`'s `update` method, providing the updated Marketing Authorization in the `Bool` format as a parameter.
 
 ```swift
 rezolveSession?.customerProfileManagerupdate(useMarketingAuthorization: Bool, completionHandler:  { [weak self] (result: Result<Bool?, RezolveError>) in
