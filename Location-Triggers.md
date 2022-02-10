@@ -62,14 +62,62 @@ rezolveSession?.rxpManager.updateUserTags(tagsPayload: tags, completionHandler: 
 ```
 
 ## Invoking Location Tracking
-After the user has identified to the backend service, and his/her **Interest Tags** are set, the last step would be to engage **Location Tracking**.
+After the user has identified to the backend service, and his/her **Interest Tags** are set, the last step would be to engage **Location Tracking**. Following is an example of a class that would handle `startMonitoring`, `stopMonitoring` user's location at will:
 
 ```swift
-let rezolveSsp = rezolveSdk?.createRezolveSsp(callback: {
-    // Placeholder for possible actions
-})
+final class RezolveLocationService {
+    var rezolveSsp: RezolveSsp?
+    
+    private var nearbyEngagementsManager: NearbyEngagementsManager? {
+        return rezolveSsp?.nearbyEngagementsManager
+    }
+    
+    init() {
+        // Ask permission to show Push Notifications
+    }
+    
+    // MARK: - Methods
+    
+    func startMonitoring() {
+        nearbyEngagementsManager?.startMonitoringForNearbyEngagements()
+        nearbyEngagementsManager?.delegate = self
+    }
+    
+    func stopMonitoring() {
+        nearbyEngagementsManager?.stopMonitoringForNearbyEngagements()
+        nearbyEngagementsManager?.stopUpdatingDistanceFromNearbyEngagements()
+        nearbyEngagementsManager?.resetNotificationSuppressData()
+        nearbyEngagementsManager?.delegate = nil
+    }
+}
+```
 
-private var nearbyEngagementsManager: NearbyEngagementsManager? {
-    return rezolveSsp?.nearbyEngagementsManager
+An extension to handle the **Rezolve Location** delegation methods would be as follows:
+
+```swift
+extension RezolveLocationService: NearbyEngagementsManagerDelegate {
+    func didStartMonitoring(for circularRegions: [CLCircularRegion], coordinate: CLLocationCoordinate2D, radius: Int) {
+        // Informs that the SDK has started monitoring regions
+    }
+    
+    func didEnter(circularRegion: GeofenceData) {
+        // The user has entered in region with data `circularRegion`
+    }
+    
+    func didExit(circularRegion: GeofenceData) {
+        // The user has left region with data `circularRegion`
+    }
+    
+    func didFail(with error: Error) {
+        // Error handling
+    }
+    
+    func didUpdateCurrentDistanceFrom(location: CLLocationCoordinate2D, geofences: [GeofenceData], beacons: [BeaconData]) {
+        // The user updated their current distance from regions
+    }
+    
+    func didReceiveInAppNotification(engagement: EngagementNotification) {
+        // Whilst Push Notifications are not allowed, this functions as a fallback
+    }
 }
 ```
