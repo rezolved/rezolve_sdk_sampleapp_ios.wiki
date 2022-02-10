@@ -1,4 +1,5 @@
 The creation of a customer profile is handled automatically for the developer when the customer logs in, assuming a profile needed to be created.
+
 The developer can only fetch and update a Customer's profile. These actions are handled by `rezolveSession`'s `customerProfileManager` in the form of `CustomerProfile` instances. A reminder, just like all other managers the `customerProfileManager` is already initialised for the developer.
 
 In order to get a logged in customer's profile, proceed by calling `customerProfileManager`'s `get` method. The only required parameter is the `completionHandler` block, since the user is already logged in.
