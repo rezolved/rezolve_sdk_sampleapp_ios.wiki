@@ -62,7 +62,7 @@ rezolveSession?.rxpManager.updateUserTags(tagsPayload: tags, completionHandler: 
 ```
 
 ## Invoking Location Tracking
-After the user has identified to the backend service, and his/her **Interest Tags** are set, the last step would be to engage **Location Tracking**. Following is an example of a class that would handle `startMonitoring`, `stopMonitoring` user's location at will:
+After the user has identified to the backend service, and his/her **Interest Tags** are set, the last step would be to engage **Location Tracking**. Following, is an example of a class that would handle `startMonitoring`, `stopMonitoring` user's location at will:
 
 ```swift
 class RezolveLocationService {
