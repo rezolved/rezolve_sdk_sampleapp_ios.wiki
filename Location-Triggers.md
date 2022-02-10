@@ -90,6 +90,14 @@ class RezolveLocationService {
 }
 ```
 
+You can initialise this class at the point where the SDK's `rezolveSdk?.createSession` is finished:
+
+```swift
+rezolveSsp = rezolveSdk?.createRezolveSsp(callback: {
+    // Additional initialisation if needed
+})
+```
+
 An extension to handle the **Rezolve Location** delegation methods would be as follows:
 
 ```swift
