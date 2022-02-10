@@ -15,6 +15,7 @@
 - [Mall Flow & Merchants](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Mall-Flow-&-Merchants)
 - [Merchant & Product Search](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Merchant-&-Product-Search)
 - [Presenting a Product](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Presenting-a-Product)
+- [Location Triggers](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Location-Triggers)
 - [Scanning Advertisements](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Scanning-Advertisements)
 - [User Activity](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/User-Activity)
 - [Create a Guest User](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/How-To:-Create-a-guest-user)
