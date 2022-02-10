@@ -27,8 +27,8 @@ rezolveSession?.rxpManager.requestCheckIn(checkInPayload: checkInPayload, comple
 # Getting available Interest Tags
 With the current user already in `check-in` state, as seen in the previous section, we can now fetch the state of the user's **Interest Tags**. An array of `RXPTag` models will be provided as a response to this request indicating the following parameters for each item:
 
-- `tagId` A unique identifier for the Interest Tag
-- `name` Descriptive name of the item
+- `tagId` A unique identifier for this item
+- `name` Descriptive name of the Interest Tag
 - `state` Indicates whether the Tag is `"UNDEFINED"`, `"ENABLED"` or `"DISABLED"` for this user
 
 ```swift
