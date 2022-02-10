@@ -41,3 +41,22 @@ rezolveSession?.rxpManager.getAllTags(completionHandler: { (result: Result<[RXPT
     }
 })
 ```
+
+## Updating Interest Tags
+The definitive step that brings your audience into the world of **Location Triggers** is to set the current user's **Interest Tags**.
+
+```swift
+let tags = RXPSelectedTagList(tags: [
+    RXPSelectedTag(tagId: , enabled: ),
+    ...
+    ...
+])
+rezolveSession?.rxpManager.updateUserTags(tagsPayload: tags, completionHandler: { (result: Result<[RXPTag], RezolveError>) in
+    switch result {
+    case .success(let models):
+        print("[RXP] Tags update success -> \(models)")
+    case .failure(let error):
+        // Error handling
+    }
+})
+```
