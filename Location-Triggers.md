@@ -43,11 +43,11 @@ rezolveSession?.rxpManager.getAllTags(completionHandler: { (result: Result<[RXPT
 ```
 
 ## Updating Interest Tags
-The definitive step that brings your audience into the world of **Location Triggers** is to set the current user's **Interest Tags**.
+The defining step that subscribes your audience into your established **Location Triggers** is updating the user's chosen **Interest Tags**, as seen on the following example:
 
 ```swift
 let tags = RXPSelectedTagList(tags: [
-    RXPSelectedTag(tagId: , enabled: ),
+    RXPSelectedTag(tagId: 1, enabled: true),
     ...
     ...
 ])
