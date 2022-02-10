@@ -76,8 +76,6 @@ class RezolveLocationService {
         // Ask permission to show Push Notifications
     }
     
-    // MARK: - Methods
-    
     func startMonitoring() {
         nearbyEngagementsManager?.startMonitoringForNearbyEngagements()
         nearbyEngagementsManager?.delegate = self
