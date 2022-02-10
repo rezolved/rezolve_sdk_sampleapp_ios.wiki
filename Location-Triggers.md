@@ -108,16 +108,16 @@ extension RezolveLocationService: NearbyEngagementsManagerDelegate {
         // The user has left region with data `circularRegion`
     }
     
-    func didFail(with error: Error) {
-        // Error handling
-    }
-    
     func didUpdateCurrentDistanceFrom(location: CLLocationCoordinate2D, geofences: [GeofenceData], beacons: [BeaconData]) {
         // The user updated their current distance from regions
     }
     
     func didReceiveInAppNotification(engagement: EngagementNotification) {
-        // Whilst Push Notifications are not allowed, this functions as a fallback
+        // Whilst Push Notifications are not allowed, this can function as a fallback
+    }
+    
+    func didFail(with error: Error) {
+        // Error handling
     }
 }
 ```
