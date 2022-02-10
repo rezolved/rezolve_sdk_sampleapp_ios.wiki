@@ -15,7 +15,7 @@ rezolveSession?.customerProfileManager.get(completionHandler:  { [weak self] (re
 })
 ```
 
-In order to update a logged in customer's profile, proceed by calling `customerProfileManager`'s `update` method, providing the updated profile in the `CustomerProfile` format as a parameter. Please note that this procedure should be performed after a customer's first login after creating a profile.
+In order to update a logged in customer's profile, proceed by calling `customerProfileManager`'s `update` method, providing the updated profile in the `CustomerProfile` format as a parameter. Please note that this procedure should be performed after a customer's first login, when creating a profile.
 
 ```swift
 rezolveSession?.customerProfileManagerupdate(customerProfile: CustomerProfile, completionHandler:  { [weak self] (result: Result<CustomerProfile, RezolveError>) in
