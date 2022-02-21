@@ -33,8 +33,8 @@ In order to fetch historical act submissions by the user proceed by calling `ssp
 ```swift
 rezolveSession?.sspActManager.submittedActs(entityId: entityId, completionHandler: { [weak self] (result: Result< SspActSubmissionBundle, RezolveError>) in
    switch result {
-      case .success(let response):
-         let submittedActs = response.data
+      case .success(let bundle):
+         let submittedActs = bundle.data
          // Handle success
       }
     case .failure(let error):
