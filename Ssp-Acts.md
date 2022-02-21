@@ -28,7 +28,7 @@ rezolveSession?.sspActManager.submitAct(actId: actId, actSubmission: sspActSubmi
 })
 ```
 
-In order to fetch historical act submissions by the user proceed by calling `sspActManager`'s `submittedActs` method, providing the entity id as a parameter. The request will return a `SspActSubmissionBundle` instance, while the submitted acts are the `data` property of this object. Please note that any question answers are a part of the act data in `SspSubmissionAnswer` format, meaning the text of the question is unavailable until the developer fetches the act. To get the question texts, the developer has to call the above-mentioned `getAct` with an adequate act id.
+In order to fetch historical act submissions by the user proceed by calling `sspActManager`'s `submittedActs` method, providing the entity id as a parameter. The request will return a `SspActSubmissionBundle` instance, while the submitted acts are the `data` property of this object. Please note that answers in the act data are in `SspSubmissionAnswer` format. Meaning the text of the question is unavailable until the developer fetches the act. To get the question texts, the developer has to call the above-mentioned `getAct` with an adequate act id.
 
 ```swift
 rezolveSession?.sspActManager.submittedActs(entityId: entityId, completionHandler: { [weak self] (result: Result< SspActSubmissionBundle, RezolveError>) in
