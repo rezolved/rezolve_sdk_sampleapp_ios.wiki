@@ -11,7 +11,6 @@ rezolveSession?.walletManager.create(paymentCard: cardToSave, completionHandler:
    switch result {
       case .success(let card):
          // Handle success
-      }
     case .failure(let error):
         // Error handling
     }
