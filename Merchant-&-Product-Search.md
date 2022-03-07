@@ -142,5 +142,5 @@ rezolveSession?.productManager.searchForProducts(using: searchData, page: pageOf
     case .failure(let error):
         // Error handling
     }
-}
+})
 ```
