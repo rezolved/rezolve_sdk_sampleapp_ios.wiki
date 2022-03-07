@@ -7,7 +7,7 @@ All payment method management is handled by the `rezolveSession`'s `walletManage
 In order to **add a payment method** to the user's payment methods, proceed by calling `walletManager`'s `create`, providing the payment method in the `PaymentCard` format as a parameter.
 
 ```swift
-rezolveSession?.walletManager.create(paymentCard: cardToSave, completionHandler: { [weak self] (result: Result<PaymentCard, RezolveError>) in
+rezolveSession?.walletManager.create(paymentCard: cardToSave, completionHandler: { [weak self] (result: Result<PaymentCard, Error>) in
    switch result {
       case .success(let card):
          // Handle success
