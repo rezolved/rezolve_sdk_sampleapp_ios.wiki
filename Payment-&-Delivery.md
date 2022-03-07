@@ -4,7 +4,7 @@ A necessary feature for any online shopping platform is management of the user's
 ## Managing Payment methods
 All payment method management is handled by the `rezolveSession`'s `walletManager` in the form of `PaymentCard` instances. A reminder, just like all other managers the `walletManager` is already initialised for the developer.
 
-In order to **add a payment method** to the user's payment methods, proceed by calling `walletManager`'s `create`, providing the payment method in the `PaymentCard` format as a parameter.
+In order to **add a payment method** to the user's payment methods, proceed by calling `walletManager`'s `create`, providing the payment method in the `PaymentCard` format as a parameter. `Address` must be created and its id must be assigned to `PaymentCard` before creating.
 
 ```swift
 rezolveSession?.walletManager.create(paymentCard: cardToSave, completionHandler: { [weak self] (result: Result<PaymentCard, Error>) in
