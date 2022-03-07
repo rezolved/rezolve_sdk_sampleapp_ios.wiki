@@ -136,7 +136,7 @@ rezolveSession?.productManager.searchForProducts(using: searchData, page: pageOf
 
                 // Assets
                 print($0.image)
-                print($0.thumbs)
+                print($0.imageThumbnails)
             }
 
     case .failure(let error):
