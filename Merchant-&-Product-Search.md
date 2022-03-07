@@ -35,7 +35,6 @@ Now we are ready to combine our desired **Query** structure along with the actua
 rezolveSession?.merchantManager.searchForMerchants(using: searchData, page: pageOffset, limit: pageLimit) { (result: Result<MerchantSearchResult, RezolveError>) in
     switch result {
     case .success(let result):
-        {
             // Current state
             print(result.merchants)
             print(result.page)
@@ -55,11 +54,6 @@ rezolveSession?.merchantManager.searchForMerchants(using: searchData, page: page
                 print($0.logo)
                 print($0.logoThumbs)
 
-                // Extra information
-                print($0.contactInformation?.name)
-                print($0.contactInformation?.email)
-                print($0.contactInformation?.phone)
-
                 // List of Stores
                 if let stores = $0.stores {
                     stores.forEach {
@@ -78,12 +72,11 @@ rezolveSession?.merchantManager.searchForMerchants(using: searchData, page: page
                     print($0.checkboxText)
                 }
             }
-        }
 
     case .failure(let error):
         // Error handling
     }
-})
+}
 ```
 
 ## Product Search
@@ -124,7 +117,6 @@ Now we are ready to combine our desired **Query** structure along with the actua
 rezolveSession?.productManager.searchForProducts(using: searchData, page: pageOffset, limit: pageLimit, completionHandler: { (result: Result<ProductSearchResult, RezolveError>) in
     switch result {
     case .success(let result):
-        {
             // Current state
             print(result.products)
             print(result.page)
@@ -146,10 +138,9 @@ rezolveSession?.productManager.searchForProducts(using: searchData, page: pageOf
                 print($0.image)
                 print($0.thumbs)
             }
-        }
 
     case .failure(let error):
         // Error handling
     }
-})
+}
 ```
