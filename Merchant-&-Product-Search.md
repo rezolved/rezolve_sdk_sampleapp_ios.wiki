@@ -23,7 +23,7 @@ let searchData = MerchantSearchData(
     orderBy: .location,
     order: .ascending,
     deviceInfo: DeviceInfo.current,
-    location: RezolveLocation(longitude: -73.9502622, latitude: 40.6726499)
+    location: Location(longitude: -73.9502622, latitude: 40.6726499)
 )
 let pageOffset: Int = 1
 let pageLimit: Int = 50
@@ -110,7 +110,7 @@ let searchData = ProductSearchData(
     merchantId: "123",
     orderBy: .price,
     order: .descending,
-    location: RezolveLocation(longitude: -73.9502622, latitude: 40.6726499),
+    location: Location(longitude: -73.9502622, latitude: 40.6726499),
     includeInResults: .products,
     deviceInfo: DeviceInfo.current
 )
