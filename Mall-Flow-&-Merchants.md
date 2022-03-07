@@ -15,7 +15,6 @@ rezolveSession?.merchantManager.getMerchants { (result: Result<[Merchant], Rezol
                 let id = $0.id
                 let name = $0.name
                 let tagline = $0.tagline
-                let contactInformation = $0.contactInformation
                 let termsAndConditions = $0.termsAndConditions
 
                 // Assets
@@ -41,7 +40,6 @@ let sampleMerchantId = "12"
 rezolveSession?.productManager.getRootCategoryForMerchantWith(id: sampleMerchantId) { (result: Result<Category, RezolveError>) in
     switch result {
     case .success(let category):
-        {
             // Basic information
             let id = category.id
             let parentId = category.parentId
@@ -55,7 +53,7 @@ rezolveSession?.productManager.getRootCategoryForMerchantWith(id: sampleMerchant
 
             // Get subcategories, if any
             if hasCategories {
-                category.categories.forEach { subCategory in
+                category.categories?.items.forEach { subCategory in
                     print(subCategory.id)
                     print(subCategory.parentId)
                     print(subCategory.name)
@@ -63,7 +61,6 @@ rezolveSession?.productManager.getRootCategoryForMerchantWith(id: sampleMerchant
                     // ...
                 }
             }
-        }
 
     case .failure(let error):
         // Error handling
@@ -82,10 +79,9 @@ let pageNavigationFilters = PageNavigationFilter(
     categoryFilter: PageNavigation(count: 100, pageIndex: 1, sortBy: "category", sort: .ascending)
 )
 
-rezolveSession?.productManager.getPaginatedCategoriesAndProducts(merchantId: sampleMerchantId, categoryId: sampleCategoryId, pageNavigationFilters: pageNavigationFilters) { (result: <Category, RezolveError>) in
+rezolveSession?.productManager.getPaginatedCategoriesAndProducts(merchantId: sampleMerchantId, categoryId: sampleCategoryId, pageNavigationFilters: pageNavigationFilters) { (result: Result<Category, RezolveError>) in
     switch result {
     case .success(let category):
-        {
             // Basic information
             let id = category.id
             let parentId = category.parentId
@@ -99,7 +95,7 @@ rezolveSession?.productManager.getPaginatedCategoriesAndProducts(merchantId: sam
 
             // Get subcategories, if any
             if hasCategories {
-                category.categories.forEach { subCategory in
+                category.categories?.items.forEach { subCategory in
                     print(subCategory.id)
                     print(subCategory.parentId)
                     print(subCategory.name)
@@ -118,7 +114,6 @@ rezolveSession?.productManager.getPaginatedCategoriesAndProducts(merchantId: sam
                     // ...
                 }
             }
-        }
 
     case .failure(let error):
         // Error handling
