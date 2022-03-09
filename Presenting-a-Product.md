@@ -22,7 +22,7 @@ rezolveSession?.productManager.getProductDetails(merchantId: sampleMerchantID, c
                 print($0)
             }
 
-            product.options.forEach { option in
+            product.options?.forEach { option in
                 print(option.label)
                 print(option.code)
                 print(option.extraInfo)
@@ -33,15 +33,14 @@ rezolveSession?.productManager.getProductDetails(merchantId: sampleMerchantID, c
                 }
             }
 
-            product.optionAvailable.forEach {
+            product.availableOptions?.forEach {
                 $0.combination.forEach { variant in
                     print(variant.code)
                     print(variant.value)
-                    print(variant.id)
                 }
             }
 
-            product.customOptions.forEach {
+            product.customOptions?.forEach {
                 print($0.isRequire)
                 print($0.optionId)
                 print($0.sortOrder)
@@ -51,7 +50,7 @@ rezolveSession?.productManager.getProductDetails(merchantId: sampleMerchantID, c
                 $0.values.forEach { value in
                     print(value.sortOrder)
                     print(value.title)
-                    print(valueId)
+                    print(value.valueId)
                 }
 
                 $0.valuesId.forEach { valueId in
