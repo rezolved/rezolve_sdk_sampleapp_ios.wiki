@@ -134,6 +134,8 @@ rezolveSession?.addressbookManager.update(address: addressToUpdate, completionHa
 
 In order to **delete an address**, proceed by calling `addressbookManager`'s `delete`, providing the address to delete in the `Address` format as a parameter.
 
+*Warning*: Address should not be used by credit card at the time of deleting
+
 ```swift
 rezolveSession?.addressbookManager.delete(address: addressToDelete, completionHandler: { [weak self] (result: Result<Void, RezolveError>) in
    switch result {
