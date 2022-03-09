@@ -24,7 +24,6 @@ rezolveSession?.walletManager.getAll(completionHandler: { [weak self] (result: R
    switch result {
       case .success(let cards):
          // Handle success
-      }
     case .failure(let error):
         // Error handling
     }
@@ -39,7 +38,6 @@ rezolveSession?.walletManager.get(id: cardId, completionHandler: { [weak self] (
    switch result {
       case .success(let card):
          // Handle success
-      }
     case .failure(let error):
         // Error handling
     }
@@ -53,7 +51,6 @@ rezolveSession?.walletManager.update(paymentCard: cardToUpdate, completionHandle
    switch result {
       case .success(let card):
          // Handle success
-      }
     case .failure(let error):
         // Error handling
     }
@@ -67,7 +64,6 @@ rezolveSession?.walletManager.delete(paymentCard: cardToDelete, completionHandle
    switch result {
       case .success():
          // Handle success
-      }
     case .failure(let error):
         // Error handling
     }
