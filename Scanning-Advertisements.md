@@ -48,6 +48,14 @@ extension ViewController: ProductDelegate {
     func onError(error: String) {
         // Error handling
     }
+
+    func onCategoryProductsResult(merchantId: String, category: Category, productsPage: PageResult<DisplayProduct>) {
+        //The user has scanned an image that resolved into RezolveSDK.PageResult<RezolveSDK.DisplayProduct>
+    }
+    
+    func onInactiveEngagement(payload: RezolveCustomPayload) {
+        // Called when eangagement is inactive 
+    }
 }
 ```
 
