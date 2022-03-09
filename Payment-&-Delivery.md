@@ -85,7 +85,6 @@ rezolveSession?.addressbookManager.create(address: address, completionHandler: {
    switch result {
       case .success(let address):
          // Handle success
-      }
     case .failure(let error):
         // Error handling
     }
@@ -99,7 +98,6 @@ rezolveSession?.addressbookManager.getAll(completionHandler: { [weak self] (resu
    switch result {
       case .success(let addresses):
          // Handle success
-      }
     case .failure(let error):
         // Error handling
     }
@@ -110,7 +108,7 @@ In order to **get a specific address**, proceed by calling `addressbookManager`'
 
 ```swift
 let addressId = "42"
-rezolveSession?.addressbookManager(id: addressId, completionHandler: { [weak self] (result: Result< Address, RezolveError>) in
+rezolveSession?.addressbookManager.get(id: addressId, completionHandler: { [weak self] (result: Result<Address, RezolveError>) in
    switch result {
       case .success(let address):
          // Handle success
@@ -124,12 +122,10 @@ rezolveSession?.addressbookManager(id: addressId, completionHandler: { [weak sel
 In order to **update a specific address**, proceed by calling `addressbookManager`'s `update`, providing the updated address in the `Address` format as a parameter.
 
 ```swift
-let addressToUpdate = PaymentCard()
-rezolveSession?.addressbookManager.update(address: addressToUpdate, completionHandler: { [weak self] (result: Result< Address, RezolveError>) in
+rezolveSession?.addressbookManager.update(address: addressToUpdate, completionHandler: { [weak self] (result: Result<Address, RezolveError>) in
    switch result {
       case .success(let address):
          // Handle success
-      }
     case .failure(let error):
         // Error handling
     }
@@ -143,7 +139,6 @@ rezolveSession?.addressbookManager.delete(address: addressToDelete, completionHa
    switch result {
       case .success():
          // Handle success
-      }
     case .failure(let error):
         // Error handling
     }
