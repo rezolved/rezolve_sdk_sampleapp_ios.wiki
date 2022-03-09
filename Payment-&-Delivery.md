@@ -149,3 +149,59 @@ rezolveSession?.addressbookManager.delete(address: addressToDelete, completionHa
     }
 })
 ```
+
+## Managing Phone numbers
+
+All phone number management is handled by the `rezolveSession`'s `phonebookManager` in the form of `Phone` instances. A reminder, just like all other managers the `phonebookManager` is already initialised for the developer.
+
+In order to **add a phone number** to the user's phone book, proceed by calling `phonebookManager`'s `create`, providing the address in the `Phone` format as a parameter.
+
+```swift
+rezolveSession?.phonebookManager.create(phoneToCreate: phone, completionHandler: { [weak self] (result: Result<Phone, RezolveError>) in
+   switch result {
+      case .success(let phone):
+         // Handle success
+    case .failure(let error):
+        // Error handling
+    }
+})
+```
+
+In order to **get a list of user's phone numbers**, proceed by calling `phonebookManager`'s `getAll`.
+
+```swift
+rezolveSession?.phonebookManager.getAll(completionHandler: { [weak self] (result: Result<[Phone], RezolveError>) in
+   switch result {
+      case .success(let phoneNumbers):
+         // Handle success
+    case .failure(let error):
+        // Error handling
+    }
+})
+```
+ 
+In order to **update a specific phone number**, proceed by calling `phonebookManager`'s `update`, providing the updated phone number in the `Phone` format as a parameter.
+
+```swift
+rezolveSession?.phonebookManager.update(phone: phoneToUpdate, completionHandler: { [weak self] (result: Result<Phone, RezolveError>) in
+   switch result {
+      case .success(let phone):
+         // Handle success
+    case .failure(let error):
+        // Error handling
+    }
+})
+```
+
+In order to **delete a phone number**, proceed by calling `phonebookManager`'s `delete`, providing the phone number to delete in the `Phone` format as a parameter.
+
+```swift
+rezolveSession?.phonebookManager.delete(phone: phoneToDelete, completionHandler: { [weak self] (result: Result<Void, RezolveError>) in
+   switch result {
+      case .success():
+         // Handle success
+    case .failure(let error):
+        // Error handling
+    }
+})
+```
