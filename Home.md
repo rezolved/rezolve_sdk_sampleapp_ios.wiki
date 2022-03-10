@@ -18,6 +18,7 @@
 - [Payment & Delivery](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Payment-&-Delivery)
 - [Instant Buy Flow](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Instant-Buy-Flow)
 - [Cart Buy Flow](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Cart-Buy-Flow)
+- [Click & Collect](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Click-&-Collect)
 - [Understanding Acts](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Ssp-Acts)
 - [Location Triggers](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Location-Triggers)
 - [Scanning Advertisements](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Scanning-Advertisements)
