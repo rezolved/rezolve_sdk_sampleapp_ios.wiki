@@ -38,7 +38,7 @@ rezolveSession?.paymentOptionManager.getPaymentOptionsForCartWith(merchantId: sa
         {
             // For this example we will assume that the user chooses the first option. Instead, we should display all available options and provide the ability to choose from a User Interface.
             let paymentMethod  = options.first?.supportedPaymentMethods.first
-            let shippingMethod = options.first?.supportedDeliveryMethods.first
+            let shippingMethod = options.first?.supportedShippingMethods.first
         }
 
     case .failure(let error):
