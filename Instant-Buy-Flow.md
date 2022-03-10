@@ -14,7 +14,7 @@ rezolveSession?.paymentOptionManager.getPaymentOptionFor(checkoutProduct: sample
         {
             // For this example we will assume that the user chooses the first option. Instead, we should display all available options and provide the ability to choose from a User Interface.
             let paymentMethod  = option.supportedPaymentMethods.first!
-            let shippingMethod = option.supportedDeliveryMethods.first!
+            let shippingMethod = option.supportedShippingMethods.first!
         }
 
     case .failure(let error):
