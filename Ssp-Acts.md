@@ -24,10 +24,13 @@ rezolveSession?.sspActManager.getAct(actId: actId, completionHandler: { [weak se
 
          // Is buy act.
          let isBuy = act.isBuy
+
          // Is information act.
          let isInformationPage = act.isInformationPage
+
          // Act custom URL (used to resolve product/category using TriggerManager.resolve(url:)).
          let customUrl = act.customUrl
+
          // Form builder data. If an act is displayed through custom elements those will go here.
          let pageBuildingBlocks: [PageElement]?
       }
