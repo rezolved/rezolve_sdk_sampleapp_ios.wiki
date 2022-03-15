@@ -31,7 +31,7 @@ rezolveSession?.sspActManager.getAct(actId: actId, completionHandler: { [weak se
          // Act custom URL (used to resolve product/category using TriggerManager.resolve(url:)).
          let customUrl = act.customUrl
 
-         // Form builder data. If an act is displayed through custom elements those will go here.
+         // Form builder data. If an act is displayed through custom elements those elements will be available here.
          let pageBuildingBlocks: [PageElement]?
       }
     case .failure(let error):
@@ -64,6 +64,25 @@ rezolveSession?.sspActManager.submittedActs(entityId: entityId, completionHandle
       case .success(let bundle):
          let submittedActs = bundle.data
          // Handle success
+         submittedActs.forEach {
+                // User information
+                let userId = $0.userId
+                let entityId = $0.entityId
+                let userName = $0.userName
+                let personTitle = $0.personTitle
+                let firstName = $0.firstName
+                let lastName = $0.lastName
+                let email = $0.email
+                let phone = $0.phone
+
+                // Submitted act information
+                let scanId = $0.scanId
+                let latitude = $0.latitude
+                let longitude = $0.longitude
+                let answers = $0.answers
+                let actName = $0.actName
+                let hasCoupons = $0.hasCoupons
+            }
       }
     case .failure(let error):
         // Error handling
