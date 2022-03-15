@@ -7,6 +7,29 @@ rezolveSession?.sspActManager.getAct(actId: actId, completionHandler: { [weak se
    switch result {
       case .success(let act):
          // Handle success
+
+         // Basic information         
+         let scanId = act.scanId
+         let id = act.id
+         let dateCreated = act.dateCreated
+         let dateUpdated = act.dateUpdated
+         let status = act.status
+         let name = act.name
+         let shortDescription = act.shortDescription
+         let longDescription = act.longDescription
+         let merchantId = act.merchantId
+         let ownerId = act.ownerId
+         let images = act.images
+         let questions = act.questions
+
+         // Is buy act.
+         let isBuy = act.isBuy
+         // Is information act.
+         let isInformationPage = act.isInformationPage
+         // Act custom URL (used to resolve product/category using TriggerManager.resolve(url:)).
+         let customUrl = act.customUrl
+         // Form builder data. If an act is displayed through custom elements those will go here.
+         let pageBuildingBlocks: [PageElement]?
       }
     case .failure(let error):
         // Error handling
