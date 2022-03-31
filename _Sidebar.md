@@ -1,3 +1,4 @@
+- [Home](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki)
 - [Introduction](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Introduction)
 - [Getting Started](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Getting-Started)
 - [Mall Flow & Merchants](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Mall-Flow-&-Merchants)
