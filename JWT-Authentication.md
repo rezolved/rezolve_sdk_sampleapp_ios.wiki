@@ -7,12 +7,14 @@ When the **Partner** creates a new user on their auth server, or wishes to assoc
 
 When a user logs in to your auth system, generate a new Login JWT and supply to `CreateSession` in the SDK. As long as the JWT is valid, the SDK can talk to Rezolve. A method is suggested below for smoothly handling JWT timeouts without interrupting the SDK session.
 
+Take a look at the following diagram in order to understang the sequence of the login/registration logic: [JWT Flow Chart](https://docs.rezolve.com/docs/android/images/wsd-jwt-flow.png)
+
 ## Terminology[](#terminology)
 | Term | Definition |
 | :--- | :--- |
-|**partner_id**|A numerical id you are assigned by Rezolve. Usually a 2-4 digit integer.|
-|**partner_api_key**|The API key you are assigned by Rezolve. 36 characters including dashes.|
-|**partner_auth_key**|The Auth key you are assigned by Rezolve. This plays the role of the JWT Secret. The partner_auth_key is typically a ~90 character hash.|
-|**JWT token**|A JSON Web Token, consisting of a header, payload, and signature. The header and signature are signed with the parther_auth_key, above. It is used as a bearer token when communicating with the Rezolve server.|
-|**accessToken**|In the IOS and Android code samples, the accessToken is the JWT Token you generated.|
-|**deviceId**|An id that is randomly generated upon app install and stored. This id is placed in both the JWT payload and x-header sent by the SDK. The Rezolve server checks that these values match to deter request origin spoofing. All calls except Registration calls require this.|
+|**partner_id**| A **numerical ID** you are assigned by **Rezolve**. Usually a 2-4 digit integer. |
+|**partner_api_key**| The **API Key** you are assigned by **Rezolve**. 36 characters including dashes. |
+|**partner_auth_key**| The **Auth Key** you are assigned by **Rezolve**. This plays the role of the **JWT Secret**. The **partner_auth_key** is typically a ~90 character hash. |
+|**JWT token**| A **JSON Web Token**, consisting of a header, payload, and signature. The header and signature are signed with the **parther_auth_key**, above. It is used as a bearer token when communicating with the **Rezolve** server. |
+|**accessToken**| In the **iOS** and **Android** code samples, the `accessToken` is the **JWT Token** you generated. |
+|**deviceId**| An ID that is randomly generated upon app install and stored. This id is placed in both the JWT payload and x-header sent by the SDK. The Rezolve server checks that these values match to deter request origin spoofing. All calls except Registration calls require this. |
