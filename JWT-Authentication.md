@@ -192,8 +192,7 @@ HMACSHA512(
 Sign the header and payload with the `partner_auth_key.`
 
 ### Generating the device_id[](#device-id)
+iOS uses the iOS "identifierForVendor" string, where the SDK supplies this to the SDK for the x-header. You will need to use this same call to supply the device_id to your auth server for storage with the user profile.
 ```swift
-// iOS uses the iOS "identifierForVendor" string, where the SDK supplies this to the SDK for the x-header.
-// You will need to use this same call to supply the device_id to your auth server for storage with the user profile.
 UIDevice.current.identifierForVendor?.uuidString
 ```
