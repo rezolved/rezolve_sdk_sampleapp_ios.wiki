@@ -143,11 +143,7 @@ Responses:
 The endpoint will reply with an **Entity ID** and the **Partner ID**. You should save the **Rezolve Entity ID** to your authentication database and associate it with the user's record.
 
 ## Logging in a User[](#login-user)
-Once a Rezolve User has been registered and an `entity_id` obtained, you can log in the user using the instructions below.
-
-For returning users, log them in via your normal method in your auth server, and then follow the instructions below.
-
-Create a new `Login JWT`, and use it as the `accessToken` in the `createSession` method.
+Once a Rezolve User has been registered and an `entity_id` obtained, you can log in the user using the instructions below. For returning users, log them in via your normal method in your auth server, and then follow the instructions below. Create a new `Login JWT`, and use it as the `accessToken` in the `createSession` method.
 
 ### JWT Header[](#jwt-header-login)
 Note the addition of the "auth" line.
