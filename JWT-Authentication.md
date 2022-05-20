@@ -12,9 +12,24 @@ Take a look at the following diagram in order to understang the sequence of the 
 ## Terminology[](#terminology)
 | Term | Definition |
 | :--- | :--- |
-|**partner_id**| A **numerical ID** you are assigned by **Rezolve**. Usually a 2-4 digit integer. |
-|**partner_api_key**| The **API Key** you are assigned by **Rezolve**. 36 characters including dashes. |
-|**partner_auth_key**| The **Auth Key** you are assigned by **Rezolve**. This plays the role of the **JWT Secret**. The **partner_auth_key** is typically a ~90 character hash. |
-|**JWT token**| A **JSON Web Token**, consisting of a header, payload, and signature. The header and signature are signed with the **parther_auth_key**, above. It is used as a bearer token when communicating with the **Rezolve** server. |
-|**accessToken**| In the **iOS** and **Android** code samples, the `accessToken` is the **JWT Token** you generated. |
-|**deviceId**| An ID that is randomly generated upon app install and stored. This id is placed in both the JWT payload and x-header sent by the SDK. The Rezolve server checks that these values match to deter request origin spoofing. All calls except Registration calls require this. |
+| **partner_id** | A **numerical ID** you are assigned by **Rezolve**. Usually a 2-4 digit integer. |
+| **partner_api_key** | The **API Key** you are assigned by **Rezolve**. 36 characters including dashes. |
+| **partner_auth_key** | The **Auth Key** you are assigned by **Rezolve**. This plays the role of the **JWT Secret**. The **partner_auth_key** is typically a ~90 character hash. |
+| **JWT token** | A **JSON Web Token**, consisting of a header, payload, and signature. The header and signature are signed with the **parther_auth_key**, above. It is used as a bearer token when communicating with the **Rezolve** server. |
+| **accessToken** | In the **iOS** and **Android** code samples, the `accessToken` is the **JWT Token** you generated. |
+| **deviceId** | An ID that is randomly generated upon app install and stored. This id is placed in both the JWT payload and x-header sent by the SDK. The Rezolve server checks that these values match to deter request origin spoofing. All calls except Registration calls require this. |
+
+## Create the Registration JWT[](#jwt-registration)
+> :information_source: For testing via cURL or Postman without a server-side JWT library, you can use [https://jwt.io/#debugger](https://jwt.io/#debugger) to generate valid JWT tokens.
+> 
+> Use [https://www.epochconverter.com/](https://www.epochconverter.com/) to generate the token expiration in Epoch time.
+> 
+> [Click here for screenshots showing registration using jwt.io and Postman.](https://docs.rezolve.com/docs/android/images/postman-example.zip)
+
+### Requirements[](#requirements)
+You must possess:
+| Field | Description | Example |
+| :--- | :--- | :--- |
+| **partner_id** | The **numerical ID** you are assigned by Rezolve | 317 |
+| **partner_api_key** | The **API Key** you are assigned by Rezolve | a1b2c3d4-e5f6-g7h8-i9j0-a1b2c3d4e5f6 |
+| **partner_auth_key** | The **Auth Key** you are assigned by Rezolve | qwer+4ty ... JYG6XavJg== (approx 90 characters) |
