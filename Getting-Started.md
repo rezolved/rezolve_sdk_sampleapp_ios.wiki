@@ -1,17 +1,17 @@
 ## Requirements[](#requirements)
-The minimum supported iOS version currently is **iOS 12** which is available in more than 98% of devices in circulation globally. The target IDE for interacting with the SDK is **Xcode 13** onwards.
+The minimum supported iOS version currently is **iOS 12** which is available in more than 98% of devices in circulation globally. The target IDE for interacting with the SDK is **Xcode 12** onwards.
 
-- [x] macOS 11.x - 12.x
-- [x] Xcode 13.x with Swift 5.x (or later)
+- [x] macOS 11.x (or later)
+- [x] Xcode 12.x with Swift 5.x (or later)
 - [x] Latest version of CocoaPods
 
 ## Get API access[](#get-api-access)
-In order to gain access Rezolve’s services, you will need to fill-in and submit our request form which can be found here:
+In order to gain access Rezolve's services, you will need to fill-in and submit our request form which can be found here:
 
 [Request a personalised API Key](https://docs.rezolve.com/docs/ios/license.html)
 
 ## Open Source SDK Sample app[](#open-source-sdk-sample-app)
-The most convenient way to get started with SDK integration is to get familiar with our SDK Sample app hosted right here on Github. This is a complete Xcode project that produces a working application, showcasing the majority of the features described in this documentation.
+The most convenient way to get started with **SDK integration** is to get familiar with our **SDK Sample app** hosted right here on **GitHub**. This is a complete Xcode project that produces a working application, showcasing the majority of the features described in this documentation.
 
 > :information_source: Remember to fill-in your API details in the file `Config.swift` before attempting to compile and run the SDK Sample app.
 
