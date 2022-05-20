@@ -51,7 +51,7 @@ You must possess:
 | Key | Value | Notes |
 | :--- | :--- | :--- |
 | **rezolve_entity_id** | :NONE: | use :NONE: when registering |
-| **partner_entity_id** | your_user_id | The unique identifier for your user record. This may be a numerical id, or an identifying string such as email address. |
+| **partner_entity_id** | your_user_id | The unique identifier for your user record. This may be a numerical ID, or an identifying string such as email address. |
 | **exp** | 1520869470 | Expiration, as a unix timestamp integer. Set the expiration value to a small number, now() + 30 minutes or less. |
 
 ```js
@@ -78,10 +78,66 @@ You may need to specify the charset as UTF8.
 * Example 1, Microsoft: `SecretKey(Encoding.UTF8.GetBytes(key));`
 * Example 2, Java: `Secret.getBytes("UTF-8");`
 
-The resulting JWT will look something like this (except without linebreaks); the first third is the header, the second third the payload, and the last third the signature:
+The resulting **JWT** will look something like this (except without linebreaks); the first third is the header, the second third the payload, and the last third the signature:
 
 ```js
 eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.
 eyJyZXpvbHZlX2VudGl0eV9pZCI6IjpOT05FOiIsInBhcnRuZXJfZW50aXR5X2lkIjoiMTIzIiwiZXhwIjoxNTIwODY5NDcwfQ.
 5y2e6QpUKcqTNLTv75nO6a6iFPVxrF8YeAH5NTg2ZO9dkub31GEs0N46Hu2IJf1bQ_vC2IOO9Z2N7drmvA_AKg
 ```
+
+## Register a new Rezolve User[](#register-user)
+After the **JWT** is created, **POST** it to the `authentication/register` endpoint. This will create a **Rezolve User**, generate a public/private keypair for the user, and return to you the corresponding **Entity ID**.
+
+Example, using Sandbox endpoint:
+
+```js
+POST: https://core.sbx.eu.rezolve.com/api/v2/authentication/register
+-H content-type: application/json
+-H x-rezolve-partner-apikey: your-api-key
+-H authorization: Bearer signed-jwt
+-d {
+  "name": "John Doe",
+  "last_name": "Doe",
+  "first_name": "John",
+  "email": "user@domain.com"
+}
+```
+
+Responses:
+
+```js
+201 OK
+{
+  "partner_id": "4",
+  "entity_id": "d89d-d34fd-fddf45g8xc7-x8c7fddg"
+}
+```
+
+```js
+400 Bad Request
+{
+  "errors": [
+    {
+      "type": "Bad Request",
+      "message": "Missing required parameters in request body. Required: [\"field1\", \"field2\"]",
+      "code": "6"
+    }
+  ]
+}
+```
+
+```js
+422 Unprocessable entity
+{
+  "errors": [
+    {
+      "type": "Bad Request",
+      "message": "Incorrect or malformed parameters",
+      "code": "5"
+    }
+  ]
+}
+```
+
+The endpoint will reply with an **Entity ID** and the **Partner ID**. You should save the **Rezolve Entity ID** to your authentication database and associate it with the user's record.
