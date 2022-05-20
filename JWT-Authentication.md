@@ -12,9 +12,9 @@ When a user logs in to your auth system, generate a new Login JWT and supply to 
 ## Terminology[](#terminology)
 | Term | Definition |
 | :--- | :--- |
-|partner_id|A numerical id you are assigned by Rezolve. Usually a 2-4 digit integer.|
-|partner_api_key|The API key you are assigned by Rezolve. 36 characters including dashes.|
-|partner_auth_key|The Auth key you are assigned by Rezolve. This plays the role of the JWT Secret. The partner_auth_key is typically a ~90 character hash.|
-|JWT token|A JSON Web Token, consisting of a header, payload, and signature. The header and signature are signed with the parther_auth_key, above. It is used as a bearer token when communicating with the Rezolve server.|
-|accessToken|In the IOS and Android code samples, the accessToken is the JWT Token you generated.|
-|deviceId|An id that is randomly generated upon app install and stored. This id is placed in both the JWT payload and x-header sent by the SDK. The Rezolve server checks that these values match to deter request origin spoofing. All calls except Registration calls require this.|
+|**partner_id**|A numerical id you are assigned by Rezolve. Usually a 2-4 digit integer.|
+|**partner_api_key**|The API key you are assigned by Rezolve. 36 characters including dashes.|
+|**partner_auth_key**|The Auth key you are assigned by Rezolve. This plays the role of the JWT Secret. The partner_auth_key is typically a ~90 character hash.|
+|**JWT token**|A JSON Web Token, consisting of a header, payload, and signature. The header and signature are signed with the parther_auth_key, above. It is used as a bearer token when communicating with the Rezolve server.|
+|**accessToken**|In the IOS and Android code samples, the accessToken is the JWT Token you generated.|
+|**deviceId**|An id that is randomly generated upon app install and stored. This id is placed in both the JWT payload and x-header sent by the SDK. The Rezolve server checks that these values match to deter request origin spoofing. All calls except Registration calls require this.|
