@@ -1,6 +1,7 @@
 - [Home](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki)
 - [Introduction](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Introduction)
 - [Getting Started](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Getting-Started)
+- [JWT Authentication](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/JWT-Authentication)
 - [Mall Flow & Merchants](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Mall-Flow-&-Merchants)
 - [Merchant & Product Search](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Merchant-&-Product-Search)
 - [Presenting a Product](https://github.com/rezolved/rezolve_sdk_sampleapp_ios/wiki/Presenting-a-Product)
