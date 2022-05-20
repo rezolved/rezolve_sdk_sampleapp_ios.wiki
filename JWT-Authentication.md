@@ -1,9 +1,7 @@
 ## Overview[](#overview)
 **Rezolve** is utilizing a **server-to-server JWT authentication system**, conformant with the [RFC7519](https://tools.ietf.org/html/rfc7519) standard. If you are not familar with **JSON Web Tokens**, the site [JWT.io](https://jwt.io/) provides an excellent primer on the use of **JWTs**, as well as links to various **JWT libraries** you can utilize.
 
-**Rezolve** expects the primary authentication of users will happen outside the **SDK**. Thus, exactly how you implement authentication in your app will depend on your existing auth system. In the server-to-server realm, however, there is only one instance in which your authentication server must interact with the Rezolve server.
-
-After that, whether or not the SDK can talk to Rezolve depends on supplying a **valid JWT** to the SDK from your auth system.
+**Rezolve** expects the primary authentication of users will happen outside the **SDK**. Thus, exactly how you implement authentication in your app will depend on your existing auth system. In the server-to-server realm, however, there is only one instance in which your authentication server must interact with the Rezolve server. After that, whether or not the SDK can talk to Rezolve depends on supplying a **valid JWT** to the SDK.
 
 When the **Partner** creates a new user on their auth server, or wishes to associate an existing user with Rezolve for the first time, the partner must generate the **Registration JWT**, and then **POST** it to the `/api/v1/authentication/register` endpoint. The Rezolve server will validate the JWT, create a new user, create the user's public/private key pair, and return to you the **Rezolve EntityId**.
 
