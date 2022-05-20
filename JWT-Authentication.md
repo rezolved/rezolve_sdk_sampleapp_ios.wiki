@@ -33,3 +33,55 @@ You must possess:
 | **partner_id** | The **numerical ID** you are assigned by Rezolve | 317 |
 | **partner_api_key** | The **API Key** you are assigned by Rezolve | a1b2c3d4-e5f6-g7h8-i9j0-a1b2c3d4e5f6 |
 | **partner_auth_key** | The **Auth Key** you are assigned by Rezolve | qwer+4ty ... JYG6XavJg== (approx 90 characters) |
+
+### JWT Header[](#jwt-header-registration)
+| Key | Value | Notes |
+| :--- | :--- | :--- |
+| **alg** | HS512 | algorithm, HMAC SHA-512 |
+| **typ** | JWT | type |
+
+```js
+{
+    "alg": "HS512",
+    "typ": "JWT"
+}
+```
+
+### JWT Payload[](#jwt-payload-registration)
+| Key | Value | Notes |
+| :--- | :--- | :--- |
+| **rezolve_entity_id** | :NONE: | use :NONE: when registering |
+| **partner_entity_id** | your_user_id | The unique identifier for your user record. This may be a numerical id, or an identifying string such as email address. |
+| **exp** | 1520869470 | Expiration, as a unix timestamp integer. Set the expiration value to a small number, now() + 30 minutes or less. |
+
+```js
+{
+    "rezolve_entity_id": ":NONE:",
+    "partner_entity_id": "partner_entity_id",
+    "exp": 1520869470
+}
+```
+
+### Signature[](#signature-registration)
+
+```js
+HMACSHA512(
+    base64UrlEncode(header) + "." +
+    base64UrlEncode(payload),
+    ${$partner_auth_key}
+)
+```
+
+Sign the header and payload with the `partner_auth_key`. It is not necessary to decode the key before using it. Pass the whole value as a string to your library's `getBytes` method.
+
+You may need to specify the charset as UTF8. 
+* Example 1, Microsoft: `SecretKey(Encoding.UTF8.GetBytes(key));`
+* Example 2, Java: `Secret.getBytes("UTF-8");`
+
+The resulting JWT will look something like this (except without linebreaks); the first third is the header, the second third the payload, and the last third the signature:
+
+```js
+eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.
+eyJyZXpvbHZlX2VudGl0eV9pZCI6IjpOT05FOiIsInBhcnRuZXJfZW50aXR5X2lkIjoiMTIzIiwiZXhwIjoxNTIwODY5NDcwfQ.
+5y2e6QpUKcqTNLTv75nO6a6iFPVxrF8YeAH5NTg2ZO9dkub31GEs0N46Hu2IJf1bQ_vC2IOO9Z2N7drmvA_AKg
+```
