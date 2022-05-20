@@ -141,3 +141,64 @@ Responses:
 ```
 
 The endpoint will reply with an **Entity ID** and the **Partner ID**. You should save the **Rezolve Entity ID** to your authentication database and associate it with the user's record.
+
+## Logging in a User[](#login-user)
+Once a Rezolve User has been registered and an `entity_id` obtained, you can log in the user using the instructions below.
+
+For returning users, log them in via your normal method in your auth server, and then follow the instructions below.
+
+Create a new `Login JWT`, and use it as the `accessToken` in the `createSession` method.
+
+### JWT Header[](#jwt-header-login)
+Note the addition of the "auth" line.
+
+| Key | Value | Notes |
+| :--- | :--- | :--- |
+| **auth** | v2 |auth version to use, login uses v2 |
+| **alg** | HS512 | algorithm, HMAC SHA-512 |
+| **typ** | JWT | type |
+
+```js
+{
+    "auth": "v2",
+    "alg": "HS512",
+    "typ": "JWT"
+}
+```
+
+### JWT Payload[](#jwt-payload-login)
+Note the addition of the device_id.
+
+| Key | Value | Notes |
+| :--- | :--- | :--- |
+| **rezolve_entity_id** | your_rezolve_entity_id | use the `entity_id` you obtained during registration |
+| **partner_entity_id** | your_partner_entity_id | set it to the unique identifier for your user record |
+| **exp** | 1520869470 | Expiration, as a unix timestamp integer. Set the expiration value to a small number, now() + 30 minutes or less. |
+| **device_id** | wlkCDA2Hy/CfMqVAShslBAR/0sAiuRIUm5jOg0a | An ID randomly generated upon app installation and stored. This ID is placed in both the JWT payload and x-header sent by the SDK. See below for generation instructions. |
+
+```js
+{
+    "rezolve_entity_id": "entity123",
+    "partner_entity_id": "partner_entity_id",
+    "exp": 1520869470, 
+    "device_id": "wlkCDA2Hy/CfMqVAShslBAR/0sAiuRIUm5jOg0a"
+}
+```
+
+### Signature[](#signature-login)
+```js
+HMACSHA512(
+    base64UrlEncode(header) + "." +
+    base64UrlEncode(payload),
+    ${$partner_auth_key}
+)
+```
+Sign the header and payload with the `partner_auth_key.`
+
+### Generating the device_id[](#device-id)
+```swift
+// iOS uses the iOS "identifierForVendor" string, so there is no need to generate it. 
+// The iOS SDK pulls this value automatically using `UIDevice.current.identifierForVendor?.uuidString` and supplies it to the SDK for the x-header.
+// You will need to use this same call to supply the device_id to your auth server for storage with the user profile.
+UIDevice.current.identifierForVendor?.uuidString
+```
